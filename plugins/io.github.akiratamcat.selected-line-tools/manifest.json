@@ -1,0 +1,46 @@
+{
+	"manifest_version": 1,
+	"id": "io.github.akiratamcat.selected-line-tools",
+	"app_min_version": "3.7",
+	"version": "1.0.0",
+	"name": "Selected Line Tools",
+	"description": "Sort, remove adjacent duplicates, trim, join and wrap the selected lines in the Markdown editor. / Markdown エディタで選択した行の並べ替え、連続した重複行と空白の削除、連結、指定位置での改行を行います。",
+	"author": "akiratamcat",
+	"homepage_url": "https://github.com/akiratamcat/joplin-plugin-selected-line-tools",
+	"repository_url": "https://github.com/akiratamcat/joplin-plugin-selected-line-tools",
+	"keywords": [
+		"sort",
+		"uniq",
+		"trim",
+		"join",
+		"wrap",
+		"fold",
+		"lines",
+		"whitespace"
+	],
+	"categories": [
+		"editor"
+	],
+	"screenshots": [
+		{
+			"src": "docs/images/main-window-light-theme-english.png",
+			"label": "The commands in Edit > Selected Line Tools and in the editor's right-click menu"
+		},
+		{
+			"src": "docs/images/main-window-light-theme-japanese.png",
+			"label": "The commands with the Japanese user interface"
+		},
+		{
+			"src": "docs/images/settings-light-theme-english.png",
+			"label": "The settings in Tools > Options > Selected Line Tools"
+		}
+	],
+	"icons": {},
+	"promo_tile": {},
+	"platforms": [
+		"desktop"
+	],
+	"_publish_hash": "sha256:9f0620c291e38743f33b5ac6d70ee2ea95b0280b05dfe2492e70a1fe23e0b54c",
+	"_publish_commit": "main:d61dfc26dd6fb7b4c05e12ba072c42b963ebb848",
+	"_npm_package_name": "joplin-plugin-selected-line-tools"
+}
