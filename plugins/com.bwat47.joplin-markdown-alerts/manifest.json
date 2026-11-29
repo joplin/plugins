@@ -2,7 +2,7 @@
 	"manifest_version": 1,
 	"id": "com.bwat47.joplin-markdown-alerts",
 	"app_min_version": "3.3",
-	"version": "1.7.7",
+	"version": "1.8.0",
 	"platforms": [
 		"desktop",
 		"mobile"
@@ -51,7 +51,7 @@
 		"src": "images/markdown-alerts-promo.png",
 		"label": "Markdown Alerts Promo Tile"
 	},
-	"_publish_hash": "sha256:c853846784f1a9da731752058f1c542ad369719b6d494a47e904c6032690a648",
-	"_publish_commit": "main:7b792f47774eb90c0588c72aee58cd714367e166",
+	"_publish_hash": "sha256:0f27a1e0d822c79937ba35cb668b6bd368cd42a2c46659986aedce6b9a0e9441",
+	"_publish_commit": "main:fa4d25c66f041e97cf3ee86406dcf41dc4f962e6",
 	"_npm_package_name": "joplin-plugin-markdown-alerts"
 }
