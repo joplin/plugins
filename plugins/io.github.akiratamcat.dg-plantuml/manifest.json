@@ -2,7 +2,7 @@
 	"manifest_version": 1,
 	"id": "io.github.akiratamcat.dg-plantuml",
 	"app_min_version": "3.1",
-	"version": "1.1.0",
+	"version": "1.2.0",
 	"name": "dg-plantuml",
 	"description": "Render PlantUML diagrams with a bundled engine. No external server, no network access. / PlantUML の図を、描画エンジン内蔵・外部通信なしで表示します。",
 	"author": "akira tamcat",
@@ -41,7 +41,7 @@
 		"48": "icons/icon-48.png",
 		"128": "icons/icon-128.png"
 	},
-	"_publish_hash": "sha256:ef2b8b60a951d7bb63bbc013c3b036b3506a4f0751fb537d749d6eb3794d09ff",
-	"_publish_commit": "master:16000b0fba08db0ceb9246861f59be72ac559926",
+	"_publish_hash": "sha256:442cd92177c34dd5da533b1859e4a5f811017588acc653f05b81e6f3d57a7434",
+	"_publish_commit": "master:47c4bde84ef81f423dee8773fb6b6055da2b4961",
 	"_npm_package_name": "joplin-plugin-dg-plantuml"
 }
