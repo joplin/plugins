@@ -1,0 +1,46 @@
+{
+	"manifest_version": 1,
+	"id": "com.mariusmos.joplin-organisation-tools",
+	"app_min_version": "3.7",
+	"platforms": [
+		"desktop",
+		"mobile"
+	],
+	"version": "3.5.0",
+	"name": "Organisation Tools",
+	"description": "Keep a large note collection healthy: missing attachment check and repair, duplicate merge, one-click archiving, notebook structure and profile maintenance. Interface in French.",
+	"author": "Marius",
+	"homepage_url": "https://github.com/mariusmos/joplin-brain",
+	"repository_url": "https://github.com/mariusmos/joplin-brain",
+	"keywords": [
+		"resources",
+		"attachments",
+		"missing",
+		"duplicates",
+		"deduplication",
+		"archive",
+		"notebooks",
+		"maintenance",
+		"logs"
+	],
+	"categories": [
+		"productivity",
+		"files"
+	],
+	"screenshots": [
+		{
+			"src": "screenshots/archive-button.png",
+			"label": "Archive button in the note toolbar"
+		}
+	],
+	"icons": {
+		"16": "icons/icon16.png",
+		"32": "icons/icon32.png",
+		"48": "icons/icon48.png",
+		"128": "icons/icon128.png"
+	},
+	"promo_tile": {},
+	"_publish_hash": "sha256:131b5c31504b5b9da0cd9a9a6ea5d218a07cd92abb757b547ea3b6640639371e",
+	"_publish_commit": "main:5b651dd496bef860fa0d02d5a52f2c7ff77f27a0",
+	"_npm_package_name": "joplin-plugin-organisation-tools"
+}
