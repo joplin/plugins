@@ -12128,5 +12128,26 @@
 		"_publish_hash": "sha256:9f0620c291e38743f33b5ac6d70ee2ea95b0280b05dfe2492e70a1fe23e0b54c",
 		"_publish_commit": "main:d61dfc26dd6fb7b4c05e12ba072c42b963ebb848",
 		"_npm_package_name": "joplin-plugin-selected-line-tools"
+	},
+	"dzen-tiur.NotesGuard": {
+		"manifest_version": 1,
+		"id": "dzen-tiur.NotesGuard",
+		"app_min_version": "3.7",
+		"version": "1.0.0",
+		"name": "NotesGuard",
+		"description": "A plugin for tracking note integrity in Joplin",
+		"author": "https://github.com/dzentiur",
+		"homepage_url": "https://github.com/dzentiur/joplin-notes-guard",
+		"repository_url": "https://github.com/dzentiur/joplin-notes-guard",
+		"keywords": [
+			"joplin-plugin"
+		],
+		"categories": [],
+		"screenshots": [],
+		"icons": {},
+		"promo_tile": {},
+		"_publish_hash": "sha256:cb353cd16560cfd47e2543e441beb7ff84ba06e33d90f7ca3469460eaab8eaac",
+		"_publish_commit": "main:3048872a49ffe31222596e9bc7a78a0570099b5c",
+		"_npm_package_name": "joplin-plugin-notes-guard"
 	}
 }
