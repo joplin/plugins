@@ -12222,5 +12222,53 @@
 		"_publish_hash": "sha256:abf1640c4ab853b5f52445c67b6eb5e7a0e8dd6d4006736a81ae0c28cec42e35",
 		"_publish_commit": "main:0.1.0",
 		"_npm_package_name": "joplin-plugin-personalized-song-gift"
+	},
+	"com.divelux.sauna-timer": {
+		"manifest_version": 1,
+		"id": "com.divelux.sauna-timer",
+		"app_min_version": "3.0",
+		"version": "1.0.0",
+		"name": "Sauna Timer & Glossary",
+		"description": "A sauna round timer in a side panel (rounds in the heat, breaks, final cool-down) and an \"Insert sauna term\" command with 145 bathing words from 25 languages (Sauna Glossary, CC BY 4.0). Optional Sauna Cedar panel theme. A timer, not medical advice.",
+		"author": "DIVELUX",
+		"homepage_url": "https://divelux.github.io/joplin-plugin-sauna-timer/",
+		"repository_url": "https://github.com/divelux/joplin-plugin-sauna-timer",
+		"keywords": [
+			"sauna",
+			"timer",
+			"glossary",
+			"interval timer",
+			"wellness",
+			"banya",
+			"onsen",
+			"hammam",
+			"language"
+		],
+		"categories": [
+			"productivity"
+		],
+		"screenshots": [
+			{
+				"src": "images/screenshot-timer.png",
+				"label": "The Sauna Timer panel next to a note: round 2 of 3 in the heat, with a progress bar of all parts of the session"
+			},
+			{
+				"src": "images/screenshot-glossary.png",
+				"label": "The Glossary tab of the panel: searching sauna words and inserting one into the note"
+			}
+		],
+		"icons": {
+			"16": "images/icon-16.png",
+			"32": "images/icon-32.png",
+			"48": "images/icon-48.png",
+			"128": "images/icon-128.png"
+		},
+		"promo_tile": {
+			"src": "images/promo-tile.png",
+			"label": "Sauna Timer & Glossary for Joplin: a timer clock on light cedar wood"
+		},
+		"_publish_hash": "sha256:c01a095e98922e6236bd90c140be3e2c9de1b15b5b32dc8144a9ca686d879e74",
+		"_publish_commit": "main:5dbfd589cdc26742971ecc766688c3d3143b4ae5",
+		"_npm_package_name": "joplin-plugin-sauna-timer"
 	}
 }
