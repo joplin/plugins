@@ -5694,10 +5694,10 @@
 	"com.cipherswami.secure.notes": {
 		"manifest_version": 1,
 		"id": "com.cipherswami.secure.notes",
-		"app_min_version": "3.3",
-		"version": "2.2.6",
+		"app_min_version": "3.6",
+		"version": "3.1.1",
 		"name": "Secure Notes",
-		"description": "Keeps your Joplin notes safe with password and encryption.",
+		"description": "Plugin to password protect and encrypt your joplin notes.",
 		"author": "Aravind Potluri",
 		"homepage_url": "https://joplinapp.org/plugins/plugin/com.cipherswami.secure.notes/",
 		"repository_url": "https://github.com/cipherswami/joplin-plugin-secure-notes",
@@ -5753,8 +5753,8 @@
 			"512": "docs/assets/icon-512.png"
 		},
 		"promo_tile": {},
-		"_publish_hash": "sha256:29000669034a7b79b242b706d597ba120a5424b1f1658a01e674d62c0651d594",
-		"_publish_commit": "main:956d95306a1dc7bccb942fae3295e841d56dddf5",
+		"_publish_hash": "sha256:53afb5bf2398cf22d5c68acf044349d5e3a2042d0b77c8a6f57f83a86c5d1f8c",
+		"_publish_commit": "main:c71b0115de5198d22cd829e234ff741619999c7b",
 		"_npm_package_name": "joplin-plugin-secure-notes"
 	},
 	"com.joplin.excalidraw-v2": {
