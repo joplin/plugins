@@ -1,0 +1,25 @@
+{
+	"manifest_version": 1,
+	"id": "lt.kokybiskasvetaine.steadfast-themes",
+	"app_min_version": "2.10",
+	"version": "1.0.0",
+	"name": "Steadfast Note Themes",
+	"description": "Four warm-paper reading themes for the Markdown viewer, each with one accent colour and every text colour at WCAG AA contrast.",
+	"author": "Justas (kokybiskasvetaine.lt)",
+	"homepage_url": "https://github.com/ello-lithuania/joplin-plugin-steadfast-themes#readme",
+	"repository_url": "https://github.com/ello-lithuania/joplin-plugin-steadfast-themes",
+	"keywords": [
+		"theme",
+		"css",
+		"markdown",
+		"viewer",
+		"typography"
+	],
+	"categories": [
+		"appearance"
+	],
+	"platforms": [
+		"desktop"
+	],
+	"_npm_package_name": "joplin-plugin-steadfast-themes"
+}

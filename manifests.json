@@ -12333,5 +12333,30 @@
 		"_publish_hash": "sha256:a25cb372fb45efdaf221c406c057d5a4639c0e9b9eef8e652d49eab6a70cf2ff",
 		"_publish_commit": "main:453d020b1093b90dea0ce4ac6dc4f2214e1e650d",
 		"_npm_package_name": "joplin-plugin-datacircle"
+	},
+	"lt.kokybiskasvetaine.steadfast-themes": {
+		"manifest_version": 1,
+		"id": "lt.kokybiskasvetaine.steadfast-themes",
+		"app_min_version": "2.10",
+		"version": "1.0.0",
+		"name": "Steadfast Note Themes",
+		"description": "Four warm-paper reading themes for the Markdown viewer, each with one accent colour and every text colour at WCAG AA contrast.",
+		"author": "Justas (kokybiskasvetaine.lt)",
+		"homepage_url": "https://github.com/ello-lithuania/joplin-plugin-steadfast-themes#readme",
+		"repository_url": "https://github.com/ello-lithuania/joplin-plugin-steadfast-themes",
+		"keywords": [
+			"theme",
+			"css",
+			"markdown",
+			"viewer",
+			"typography"
+		],
+		"categories": [
+			"appearance"
+		],
+		"platforms": [
+			"desktop"
+		],
+		"_npm_package_name": "joplin-plugin-steadfast-themes"
 	}
 }
