@@ -12270,5 +12270,33 @@
 		"_publish_hash": "sha256:c01a095e98922e6236bd90c140be3e2c9de1b15b5b32dc8144a9ca686d879e74",
 		"_publish_commit": "main:5dbfd589cdc26742971ecc766688c3d3143b4ae5",
 		"_npm_package_name": "joplin-plugin-sauna-timer"
+	},
+	"com.gunsnprices.joplin": {
+		"manifest_version": 1,
+		"id": "com.gunsnprices.joplin",
+		"app_min_version": "3.1",
+		"version": "0.1.0",
+		"name": "GunsNPrices",
+		"description": "Normalize caliber names, insert cost per round for ammo and add range log tables to your notes. Works offline.",
+		"author": "GunsNPrices",
+		"homepage_url": "https://gunsnprices.com",
+		"repository_url": "https://github.com/gunsnprices/joplin-plugin-gunsnprices",
+		"keywords": [
+			"firearms",
+			"guns",
+			"ammo",
+			"caliber",
+			"cost per round",
+			"range log",
+			"shooting"
+		],
+		"categories": [
+			"editor",
+			"productivity"
+		],
+		"screenshots": [],
+		"_publish_hash": "sha256:e8c90982adeea8dd276f03126553a93804877aebd2229136ce4149db7839521b",
+		"_publish_commit": "main:2e91b5b0238fd09acd2a88ed22a7b2b2499bb352",
+		"_npm_package_name": "joplin-plugin-gunsnprices"
 	}
 }
