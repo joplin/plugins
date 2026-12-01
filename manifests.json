@@ -8566,7 +8566,7 @@
 			"desktop",
 			"mobile"
 		],
-		"version": "2.11.1",
+		"version": "2.12.0",
 		"name": "Cockpit",
 		"description": "A tasks-and-notes command center panel: due dates with drag and drop and a calendar picker, checkbox progress rings, notebook and search filters, view profiles, and notebook management - on desktop and mobile.",
 		"author": "pmslava",
@@ -8602,8 +8602,8 @@
 				"label": "The alarm picker: ISO date, 24-hour time, a Monday-first calendar, and quick shortcuts"
 			}
 		],
-		"_publish_hash": "sha256:2968d78b430e056f9edc2826eedfff2dc88dbf259eb11565ad0060060c6434dc",
-		"_publish_commit": "master:ca8513555063dac1c3cee0a3fcc815bcafec48c6",
+		"_publish_hash": "sha256:0c8161347e5a3b218c1deb72f184f58c461be5a6b3afb99d02b20c76a1682501",
+		"_publish_commit": "master:544f1ff7167982922888242fa22d86eb3a116821",
 		"_npm_package_name": "joplin-plugin-cockpit"
 	},
 	"com.madusanka.htmlBlocks": {
