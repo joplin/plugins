@@ -1,0 +1,35 @@
+{
+	"manifest_version": 1,
+	"id": "dev.datacircle.joplin",
+	"app_min_version": "3.7",
+	"version": "0.1.0",
+	"name": "Datacircle",
+	"description": "Find the best GTM APIs. Put tables of Datacircle's API scores and prices in your notes, from the open API, with no key.",
+	"author": "Datacircle",
+	"homepage_url": "https://datacircle.dev",
+	"repository_url": "https://github.com/waynehamadi/joplin-plugin-datacircle",
+	"keywords": [
+		"datacircle",
+		"gtm",
+		"api",
+		"api pricing",
+		"tables"
+	],
+	"categories": [
+		"integrations",
+		"productivity"
+	],
+	"platforms": [
+		"desktop"
+	],
+	"screenshots": [],
+	"icons": {
+		"16": "images/icon16.png",
+		"32": "images/icon32.png",
+		"48": "images/icon48.png",
+		"128": "images/icon128.png"
+	},
+	"_publish_hash": "sha256:a25cb372fb45efdaf221c406c057d5a4639c0e9b9eef8e652d49eab6a70cf2ff",
+	"_publish_commit": "main:453d020b1093b90dea0ce4ac6dc4f2214e1e650d",
+	"_npm_package_name": "joplin-plugin-datacircle"
+}
