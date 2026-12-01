@@ -1,0 +1,27 @@
+{
+	"manifest_version": 1,
+	"id": "com.personalizedsonggift.joplin.brief",
+	"app_min_version": "3.0",
+	"version": "1.0.0",
+	"name": "Personalized Song Gift Brief Builder",
+	"description": "A personalized song gift with their name in the chorus, written from your story. Turn a Joplin note into a validated song-gift brief and pre-filled creation link.",
+	"author": "Personalized Song Gift",
+	"homepage_url": "https://personalized-song-gift.com/?utm_source=joplin&utm_medium=plugin",
+	"repository_url": "https://gitlab.com/daniel7dat/personalized-song-gift-sdks",
+	"keywords": [
+		"personalized-song-gift",
+		"song-brief",
+		"custom-song",
+		"music-gift",
+		"writing"
+	],
+	"categories": [
+		"productivity"
+	],
+	"screenshots": [],
+	"icons": {},
+	"promo_tile": {},
+	"_publish_hash": "sha256:abf1640c4ab853b5f52445c67b6eb5e7a0e8dd6d4006736a81ae0c28cec42e35",
+	"_publish_commit": "main:0.1.0",
+	"_npm_package_name": "joplin-plugin-personalized-song-gift"
+}
