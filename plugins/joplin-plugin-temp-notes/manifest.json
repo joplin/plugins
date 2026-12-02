@@ -1,0 +1,57 @@
+{
+	"manifest_version": 1,
+	"id": "joplin-plugin-temp-notes",
+	"app_min_version": "3.0",
+	"app_min_version_mobile": "3.0",
+	"version": "0.2.0",
+	"name": "Temp Notes",
+	"description": "Set a self-destruct date and time on notes and to-dos. At the deadline the note is moved to the trash (default) or deleted permanently. Fully local.",
+	"author": "al3xg0r",
+	"homepage_url": "https://github.com/agteamdev/joplin-plugin-temp-notes",
+	"repository_url": "https://github.com/agteamdev/joplin-plugin-temp-notes",
+	"categories": [
+		"productivity"
+	],
+	"icons": {
+		"256": "docs/icon_256.png"
+	},
+	"promo_tile": {
+		"src": "https://raw.githubusercontent.com/agteamdev/joplin-plugin-temp-notes/main/docs/temp-notes.png",
+		"label": "Temp Notes: a yellow note with a clock and the text Self-destructing notes for Joplin"
+	},
+	"screenshots": [
+		{
+			"src": "https://raw.githubusercontent.com/agteamdev/joplin-plugin-temp-notes/main/docs/screenshot-dialog.png",
+			"label": "Dialog for setting a self-destruct date and time, with quick presets"
+		},
+		{
+			"src": "https://raw.githubusercontent.com/agteamdev/joplin-plugin-temp-notes/main/docs/screenshot-dialog-warning.png",
+			"label": "Permanent deletion shows a clear warning"
+		},
+		{
+			"src": "https://raw.githubusercontent.com/agteamdev/joplin-plugin-temp-notes/main/docs/screenshot-list.png",
+			"label": "List of notes with deadlines: time left, deletion mode, edit, +1 hour, +1 day and remove"
+		},
+		{
+			"src": "https://raw.githubusercontent.com/agteamdev/joplin-plugin-temp-notes/main/docs/screenshot-settings.png",
+			"label": "Plugin settings: sync wait, bulk-delete question, automatic notebook deadline, title mark, log options"
+		}
+	],
+	"keywords": [
+		"joplin-plugin",
+		"joplin",
+		"plugin",
+		"temporary",
+		"self-destruct",
+		"expire",
+		"auto-delete",
+		"deadline"
+	],
+	"platforms": [
+		"desktop",
+		"mobile"
+	],
+	"_publish_hash": "sha256:db969e840124b586cbee3440847712d1ae91f7f58ae11589f747bafccddee745",
+	"_publish_commit": "main:b05e7af03bc78de68a32e14557ab47d7e068947e",
+	"_npm_package_name": "joplin-plugin-temp-notes"
+}
