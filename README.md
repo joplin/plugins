@@ -459,6 +459,7 @@ This repository contains the following plugins:
 | -     | [⬇️](https://github.com/joplin/plugins/raw/master/plugins/io.github.developerzohaib786.wordcount/plugin.jpl) | Word Count &amp; Reading Time | 1.0.0 | A simple utility to track word count and estimated reading time. | Muhammad Zohaib Irshad |
 | [🏠](https://github.com/bwat47/joplin-wrapped-line-indent) | [⬇️](https://github.com/joplin/plugins/raw/master/plugins/com.bwat47.joplin-wrapped-line-indent/plugin.jpl) | Wrapped Line Indentation | 1.2.1 | Indent wrapped lines in the markdown editor (hanging indent) | bwat47 |
 | -     | [⬇️](https://github.com/joplin/plugins/raw/master/plugins/org.joplinapp.plugins.YesYouKan/plugin.jpl) | YesYouKan | 1.1.3 | Create and manage Kanban boards from Joplin | Laurent Cozic |
+| [🏠](https://getyoutubetranscript.com) | [⬇️](https://github.com/joplin/plugins/raw/master/plugins/com.getyoutubetranscript.joplin/plugin.jpl) | YouTube Transcript | 0.1.0 | Insert a YouTube video's transcript at the cursor, or create a new note from it. Needs a getyoutubetranscript.com API key. | tubeagentkit |
 | [🏠](https://github.com/jannessm/joplin-zotero-link) | [⬇️](https://github.com/joplin/plugins/raw/master/plugins/nz.magnusso.zotero-link/plugin.jpl) | Zotero Link | 2.2.0 | Link Zotero entries in notes | Jannes Magnusson |
 | -     | [⬇️](https://github.com/joplin/plugins/raw/master/plugins/joplin-plugin-mlab-move-note/plugin.jpl) | Перемещение заметок | 2.0.0 | Перемещение заметок внутри блокнота при пользовательской сортировке. | mlab  |
 <!-- PLUGIN_LIST -->

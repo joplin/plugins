@@ -12415,5 +12415,36 @@
 		"_publish_hash": "sha256:db969e840124b586cbee3440847712d1ae91f7f58ae11589f747bafccddee745",
 		"_publish_commit": "main:b05e7af03bc78de68a32e14557ab47d7e068947e",
 		"_npm_package_name": "joplin-plugin-temp-notes"
+	},
+	"com.getyoutubetranscript.joplin": {
+		"manifest_version": 1,
+		"id": "com.getyoutubetranscript.joplin",
+		"app_min_version": "3.0",
+		"version": "0.1.0",
+		"name": "YouTube Transcript",
+		"description": "Insert a YouTube video's transcript at the cursor, or create a new note from it. Needs a getyoutubetranscript.com API key.",
+		"author": "tubeagentkit",
+		"homepage_url": "https://getyoutubetranscript.com",
+		"repository_url": "https://github.com/tubeagentkit/youtube-transcript-joplin",
+		"keywords": [
+			"youtube",
+			"transcript",
+			"captions",
+			"subtitles",
+			"video",
+			"notes"
+		],
+		"categories": [
+			"productivity"
+		],
+		"platforms": [
+			"desktop"
+		],
+		"screenshots": [],
+		"icons": {},
+		"promo_tile": {},
+		"_publish_hash": "sha256:2667bd44dd19ec65699715481c528865ece5312e1ff638c9b17cbe0f97d1986b",
+		"_publish_commit": "main:ab2d896d4063760873447e65463d99aef982322f",
+		"_npm_package_name": "joplin-plugin-getyoutubetranscript"
 	}
 }
