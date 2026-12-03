@@ -2,7 +2,7 @@
 	"manifest_version": 1,
 	"id": "io.github.akiratamcat.note-history-diff",
 	"app_min_version": "3.7",
-	"version": "1.2.0",
+	"version": "1.2.1",
 	"name": "Note History Diff",
 	"description": "Compare two revisions of a note and see what changed. / ノートの 2 つの版を比べて、変わったところを表示します。",
 	"author": "akiratamcat",
@@ -37,7 +37,7 @@
 	"platforms": [
 		"desktop"
 	],
-	"_publish_hash": "sha256:18779b13f3b3524a8099483023a116b306b819cd23fcb217d29119af1f9970e3",
-	"_publish_commit": "master:c3068a2edee379ae5324c2480264725387440c05",
+	"_publish_hash": "sha256:30f7c7fe1a61ef573221030d037012eef3b039d005c645abdcba1dcb7420148b",
+	"_publish_commit": "master:1fea7abf6aef64ad783ff74129a88d0a36a7afc8",
 	"_npm_package_name": "joplin-plugin-note-history-diff"
 }
