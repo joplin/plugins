@@ -12446,5 +12446,41 @@
 		"_publish_hash": "sha256:2667bd44dd19ec65699715481c528865ece5312e1ff638c9b17cbe0f97d1986b",
 		"_publish_commit": "main:ab2d896d4063760873447e65463d99aef982322f",
 		"_npm_package_name": "joplin-plugin-getyoutubetranscript"
+	},
+	"com.jk.personalgrowthtracker": {
+		"manifest_version": 1,
+		"id": "com.jk.personalgrowthtracker",
+		"app_min_version": "3.7.24",
+		"version": "1.1.2",
+		"name": "Personal Growth Tracker",
+		"description": "Local Markdown habit tracking, reflection, scorecards, and annual growth trends.",
+		"author": "Jeremy Kuehn",
+		"keywords": [
+			"habits",
+			"reflection",
+			"streaks",
+			"growth"
+		],
+		"categories": [
+			"productivity",
+			"editor"
+		],
+		"platforms": [
+			"desktop"
+		],
+		"repository_url": "https://github.com/arkterra90/joplin-personal-growth-tracker",
+		"screenshots": [
+			{
+				"src": "https://cdn.jsdelivr.net/npm/joplin-plugin-personal-growth-tracker@1.1.2/docs/screenshots/tracker-light.png",
+				"label": "Daily Habit Tracker in Joplin’s light theme"
+			},
+			{
+				"src": "https://cdn.jsdelivr.net/npm/joplin-plugin-personal-growth-tracker@1.1.2/docs/screenshots/tracker-dark.png",
+				"label": "Daily Habit Tracker in Joplin’s dark theme"
+			}
+		],
+		"_publish_hash": "sha256:cf1579dfdd04578b4f1811e771f91f9085e1d1b3765fd0f6f1a644e37c9627c3",
+		"_publish_commit": "main:a996b455e1a6ebb742506d44b7d179a86ab109df",
+		"_npm_package_name": "joplin-plugin-personal-growth-tracker"
 	}
 }
