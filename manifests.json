@@ -12482,5 +12482,29 @@
 		"_publish_hash": "sha256:cf1579dfdd04578b4f1811e771f91f9085e1d1b3765fd0f6f1a644e37c9627c3",
 		"_publish_commit": "main:a996b455e1a6ebb742506d44b7d179a86ab109df",
 		"_npm_package_name": "joplin-plugin-personal-growth-tracker"
+	},
+	"ai.desearch.joplin.search": {
+		"manifest_version": 1,
+		"id": "ai.desearch.joplin.search",
+		"app_min_version": "3.7.24",
+		"version": "0.1.0",
+		"name": "Desearch Web Search",
+		"description": "Search the web in Joplin and open sources with Desearch.",
+		"author": "Desearch",
+		"homepage_url": "https://www.desearch.ai/",
+		"platforms": [
+			"desktop"
+		],
+		"keywords": [
+			"desearch",
+			"web search",
+			"sources"
+		],
+		"categories": [
+			"search",
+			"integrations"
+		],
+		"_publish_hash": "sha256:3d795b97d517d57ee191a515dd6e73b3759d074afd3999ebeb80b61872c778d5",
+		"_npm_package_name": "joplin-plugin-desearch"
 	}
 }
