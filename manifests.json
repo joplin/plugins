@@ -12506,5 +12506,37 @@
 		],
 		"_publish_hash": "sha256:3d795b97d517d57ee191a515dd6e73b3759d074afd3999ebeb80b61872c778d5",
 		"_npm_package_name": "joplin-plugin-desearch"
+	},
+	"io.github.latexcompat.brackets": {
+		"manifest_version": 1,
+		"id": "io.github.latexcompat.brackets",
+		"app_min_version": "3.1",
+		"version": "0.2.5",
+		"name": "LaTeX Bracket Compatibility",
+		"description": "Paste LaTeX from ChatGPT and other sources. Preview six bracket and dollar math formats directly in the Markdown editor; click to edit, render offline, keep note source unchanged.",
+		"author": "LaTeX Bracket Compatibility contributors",
+		"keywords": [
+			"latex",
+			"katex",
+			"math",
+			"live preview",
+			"chatgpt",
+			"markdown",
+			"mathml",
+			"formula",
+			"codemirror"
+		],
+		"platforms": [
+			"desktop"
+		],
+		"homepage_url": "https://github.com/wx5223/joplin-latex-compat",
+		"repository_url": "https://github.com/wx5223/joplin-latex-compat",
+		"categories": [
+			"editor",
+			"viewer"
+		],
+		"_publish_hash": "sha256:0f6e60af9a411d06f3a00b3b2f74487e0947397b55c7fca302424e98a53434d5",
+		"_publish_commit": "main:b55c7daf6100fde0db039b959d8fd8d610658763",
+		"_npm_package_name": "joplin-plugin-latex-bracket-compatibility"
 	}
 }
