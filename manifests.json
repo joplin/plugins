@@ -11416,7 +11416,7 @@
 		"manifest_version": 1,
 		"id": "com.bwat47.joplin-enhanced-rendering",
 		"app_min_version": "3.7",
-		"version": "0.5.1",
+		"version": "0.6.0",
 		"platforms": [
 			"desktop",
 			"mobile"
@@ -11460,8 +11460,8 @@
 			"src": "images/promo_tile.png",
 			"label": "Enhanced Rendering Promo Tile"
 		},
-		"_publish_hash": "sha256:53fa7f0efe08e352f596ec2a5dc94e0d8b93c7c7848fede795d68a6df68e4fec",
-		"_publish_commit": "main:bbd36e2e975bd806b925346a2e86461fa24917e1",
+		"_publish_hash": "sha256:844c8976ab609572bb0c566f9f9b792d41eb7591ecfb00e5c47c0bdea9517312",
+		"_publish_commit": "main:9e95293f9794268f18d7886216110908e3cb9651",
 		"_npm_package_name": "joplin-plugin-enhanced-rendering"
 	},
 	"io.github.spingras.hue-md": {
