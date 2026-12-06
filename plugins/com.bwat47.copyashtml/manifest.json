@@ -2,7 +2,7 @@
 	"manifest_version": 1,
 	"id": "com.bwat47.copyashtml",
 	"app_min_version": "3.5.11",
-	"version": "1.7.3",
+	"version": "1.7.4",
 	"name": "Copy as HTML",
 	"description": "Allows you to copy text with HTML (rich text) formatting from the markdown editor (including images). Also allows you to copy as plain text (without markdown formatting)",
 	"author": "bwat47",
@@ -48,7 +48,7 @@
 		"src": "images/copyashtml_promo_tile.png",
 		"label": "Copy as HTML Promo Tile"
 	},
-	"_publish_hash": "sha256:657a8a15d17a0252193b2bd41557f418117364185961614f19773917989aaa89",
-	"_publish_commit": "main:da4b72945ed11a587028c50699d735e855749bba",
+	"_publish_hash": "sha256:ef35a1317a31e4a717fefc2ee3d5b500690ea799a70721b3bb520927ea4b1c1f",
+	"_publish_commit": "main:968f2f0c983ed26a95b80b60d30384896a2609fa",
 	"_npm_package_name": "joplin-plugin-copy-as-html"
 }
