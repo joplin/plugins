@@ -12538,5 +12538,35 @@
 		"_publish_hash": "sha256:0f6e60af9a411d06f3a00b3b2f74487e0947397b55c7fca302424e98a53434d5",
 		"_publish_commit": "main:b55c7daf6100fde0db039b959d8fd8d610658763",
 		"_npm_package_name": "joplin-plugin-latex-bracket-compatibility"
+	},
+	"bluedrink9.joplin-commenter": {
+		"manifest_version": 1,
+		"id": "bluedrink9.joplin-commenter",
+		"app_min_version": "3.7",
+		"version": "1.0.0",
+		"name": "Joplin commenter",
+		"description": "Add a button and keyboard shortcut for commenting out selected/lines with HTML comments",
+		"author": "bluedrink9",
+		"homepage_url": "https://github.com/BlueDrink9/joplin-commenter",
+		"repository_url": "https://github.com/BlueDrink9/joplin-commenter",
+		"platforms": [
+			"desktop",
+			"mobile"
+		],
+		"keywords": [
+			"comment",
+			"html",
+			"editor",
+			"mobile"
+		],
+		"categories": [
+			"editor"
+		],
+		"screenshots": [],
+		"icons": {},
+		"promo_tile": {},
+		"_publish_hash": "sha256:4fc61a3882f2fbf8fc1c229a8242d9f363ceec59b62854d48bd7f39654876959",
+		"_publish_commit": "main:d17d5aab2fa64eaffbf40525198332c66c7fc752",
+		"_npm_package_name": "joplin-plugin-commenter"
 	}
 }
