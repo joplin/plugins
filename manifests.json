@@ -12647,5 +12647,45 @@
 		"_publish_hash": "sha256:f1a330cddbacc0fe1012c2c769aa01beff3862f184088237c1706c10105e75e6",
 		"_publish_commit": "main:14e99b32fea0227a55aed9a8a072d7b21e96acff",
 		"_npm_package_name": "joplin-plugin-nodecode"
+	},
+	"io.github.ivanagyro.joplin-plugin-pangu": {
+		"manifest_version": 1,
+		"id": "io.github.ivanagyro.joplin-plugin-pangu",
+		"app_min_version": "3.1",
+		"version": "0.1.0",
+		"name": "Pangu Spacing 盤古之白",
+		"description": "Add spaces between CJK and Latin characters (pangu spacing). Show them in the viewer with CSS text-autospace (normal or emulated replace) or pangu.js, or write them into the note with one click, Markdown-aware and undoable with Ctrl+Z.",
+		"author": "IvanaGyro",
+		"homepage_url": "https://github.com/IvanaGyro/joplin-plugin-pangu",
+		"repository_url": "https://github.com/IvanaGyro/joplin-plugin-pangu",
+		"keywords": [
+			"pangu",
+			"spacing",
+			"cjk",
+			"chinese",
+			"japanese",
+			"korean",
+			"autospace",
+			"text-autospace",
+			"typography",
+			"盤古之白"
+		],
+		"categories": [
+			"editor",
+			"viewer"
+		],
+		"screenshots": [],
+		"icons": {
+			"16": "assets/icon-16.png",
+			"32": "assets/icon-32.png",
+			"48": "assets/icon-48.png",
+			"128": "assets/icon-128.png"
+		},
+		"promo_tile": {
+			"src": "assets/promo-tile.png"
+		},
+		"_publish_hash": "sha256:1b9a8216ab2c43608771df440c57417b89399da714253da5cda5883398fbc1dc",
+		"_publish_commit": "master:ec31ea754d747f4e85485d87a1b8ddcdfa1604c0eab2b8685e14ff5a3edf5575",
+		"_npm_package_name": "joplin-plugin-pangu"
 	}
 }
