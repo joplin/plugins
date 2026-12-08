@@ -12568,5 +12568,46 @@
 		"_publish_hash": "sha256:4fc61a3882f2fbf8fc1c229a8242d9f363ceec59b62854d48bd7f39654876959",
 		"_publish_commit": "main:d17d5aab2fa64eaffbf40525198332c66c7fc752",
 		"_npm_package_name": "joplin-plugin-commenter"
+	},
+	"real.ursus-tree.panel": {
+		"manifest_version": 1,
+		"id": "real.ursus-tree.panel",
+		"app_min_version": "3.0",
+		"version": "1.0.0",
+		"name": "Tree Panel",
+		"description": "Obsidian-like file explorer for Joplin: notebooks and notes in one collapsible tree that replaces both the sidebar and the note list, so your notes get more room.",
+		"author": "Real.Ursus",
+		"homepage_url": "https://github.com/RealUrsus/TreePanel",
+		"repository_url": "https://github.com/RealUrsus/TreePanel",
+		"keywords": [
+			"tree",
+			"sidebar",
+			"panel",
+			"notebooks",
+			"folders",
+			"notes",
+			"explorer",
+			"file tree",
+			"navigation"
+		],
+		"categories": [
+			"appearance",
+			"productivity",
+			"search"
+		],
+		"screenshots": [],
+		"icons": {
+			"16": "icons/16.png",
+			"32": "icons/32.png",
+			"48": "icons/48.png",
+			"128": "icons/128.png"
+		},
+		"promo_tile": {},
+		"platforms": [
+			"desktop"
+		],
+		"_publish_hash": "sha256:22bd6854cf69b9e7ce6af038600746e2b5aea44fa72a544ba67d9732a02dd4c4",
+		"_publish_commit": "main:465464167ce6937c0582feda518ba08836f0bb60",
+		"_npm_package_name": "joplin-plugin-tree-panel"
 	}
 }
