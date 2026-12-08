@@ -12609,5 +12609,43 @@
 		"_publish_hash": "sha256:22bd6854cf69b9e7ce6af038600746e2b5aea44fa72a544ba67d9732a02dd4c4",
 		"_publish_commit": "main:465464167ce6937c0582feda518ba08836f0bb60",
 		"_npm_package_name": "joplin-plugin-tree-panel"
+	},
+	"ai.nodecode.joplin": {
+		"manifest_version": 1,
+		"id": "ai.nodecode.joplin",
+		"app_min_version": "3.0",
+		"version": "0.1.0",
+		"name": "Nodecode Cyber v1",
+		"description": "Use Nodecode Cyber v1 (abliterated DeepSeek V4.1 Flash, 1M context, memory-only ZDR) inside Joplin to chat over notes, review code and security findings, and summarize Markdown.",
+		"author": "Foresight Labs",
+		"homepage_url": "https://nodecode.ai/cyber",
+		"repository_url": "https://github.com/nodecode-ai/joplin-plugin-nodecode",
+		"keywords": [
+			"nodecode",
+			"cyber-v1",
+			"ai",
+			"llm",
+			"security",
+			"privacy",
+			"zdr",
+			"assistant"
+		],
+		"categories": [
+			"integrations",
+			"productivity",
+			"developer tools"
+		],
+		"platforms": [
+			"desktop"
+		],
+		"icons": {
+			"128": "images/icon-128.png",
+			"256": "images/icon-256.png"
+		},
+		"screenshots": [],
+		"promo_tile": {},
+		"_publish_hash": "sha256:f1a330cddbacc0fe1012c2c769aa01beff3862f184088237c1706c10105e75e6",
+		"_publish_commit": "main:14e99b32fea0227a55aed9a8a072d7b21e96acff",
+		"_npm_package_name": "joplin-plugin-nodecode"
 	}
 }
