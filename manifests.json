@@ -12742,5 +12742,27 @@
 		"_publish_hash": "sha256:82beac95f735a0db4dd39e5ac0b88a4c4ded8022681fddfb43ea15b3168b77c0",
 		"_publish_commit": "",
 		"_npm_package_name": "joplin-plugin-llm-text-cleaner"
+	},
+	"io.luroa.studio.planner": {
+		"manifest_version": 1,
+		"id": "io.luroa.studio.planner",
+		"app_min_version": "2.8",
+		"version": "0.1.0",
+		"name": "Luroa Dual-Engine Storyboard & Pricing Planner",
+		"description": "Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work. Insert GPT Image 2.6 + MiniMax H3 Animate with Sound prompt sheets, live pricing.md tables, and FFmpeg recipes into Joplin notes.",
+		"author": "Luroa AI",
+		"homepage_url": "https://luroa.ai/pricing",
+		"repository_url": "https://gitlab.com/senthillai/luroa-sdks",
+		"keywords": [
+			"luroa",
+			"ai-video",
+			"ai-image",
+			"storyboard",
+			"ffmpeg"
+		],
+		"categories": [
+			"productivity"
+		],
+		"_npm_package_name": "joplin-plugin-luroa-studio"
 	}
 }
