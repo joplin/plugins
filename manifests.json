@@ -10639,7 +10639,7 @@
 			"desktop",
 			"mobile"
 		],
-		"version": "1.9.13",
+		"version": "1.9.14",
 		"name": "JotDrop",
 		"description": "All your notes as Google Keep-style cards: pin, color, drag into your own order, tick checklists, set reminders, archive, and take a quick note. No account needed. Optional: bring in notes from the JotDrop app through JotDrop Cloud.",
 		"author": "Diexar Labs",
@@ -10681,8 +10681,8 @@
 				"label": "The JotDrop board in Joplin for Android"
 			}
 		],
-		"_publish_hash": "sha256:fd0a09bbc9aeccd273c48e537a639123dbddbd052c781793762797fca77b6817",
-		"_publish_commit": "main:0a0b6cf27629353e4dc8a0cfabde6a925a5b0395",
+		"_publish_hash": "sha256:c3f052674eb1130b623b6e7b7de8597c59cc1883d84bba600120f6e7614cd6a4",
+		"_publish_commit": "main:89d6fd0fc5a2a147505bf8878b57036a9c4339e5",
 		"_npm_package_name": "joplin-plugin-jotdrop"
 	},
 	"com.coworkingview.joplin": {
