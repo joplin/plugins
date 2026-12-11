@@ -11468,7 +11468,7 @@
 		"manifest_version": 1,
 		"id": "io.github.spingras.hue-md",
 		"app_min_version": "3.0",
-		"version": "0.2.8",
+		"version": "0.2.9",
 		"name": "Hue MD",
 		"description": "Hue Markdown in the note viewer: colored spans {ok: text}, diff spans, key caps [[Ctrl+C]], progress bars, multi-state tasks and drawn +-- callout boxes, side by side too.",
 		"author": "spingras",
@@ -11488,11 +11488,16 @@
 			"viewer",
 			"appearance"
 		],
-		"screenshots": [],
+		"screenshots": [
+			{
+				"src": "https://raw.githubusercontent.com/spingras/hue-md/v0.2.9/packages/joplin-hue/images/screenshot-viewer.png",
+				"label": "A project note in the Joplin viewer with Hue MD status colors, a callout box, task states, a progress bar and two boxes side by side"
+			}
+		],
 		"icons": {},
 		"promo_tile": {},
-		"_publish_hash": "sha256:3fea13151e27ef9e64b3ff7bcc742c01a512147247d3c06a2cbba8bf47340c30",
-		"_publish_commit": "master:ffdbcba21fae3866ae8b2075e8d9e9accd933c8f",
+		"_publish_hash": "sha256:382c6332e480b28e4a5faec956285039e993719683574f9741412406c9011062",
+		"_publish_commit": "master:7faae05274597ab76edd38e5978b79949994556d",
 		"_npm_package_name": "joplin-plugin-hue-md"
 	},
 	"com.joplin.plugin.read-distraction-free": {
