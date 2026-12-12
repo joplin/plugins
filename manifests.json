@@ -12690,7 +12690,11 @@
 		"manifest_version": 1,
 		"id": "io.github.ivanagyro.joplin-plugin-pangu",
 		"app_min_version": "3.1",
-		"version": "0.1.0",
+		"platforms": [
+			"desktop",
+			"mobile"
+		],
+		"version": "0.1.1",
 		"name": "Pangu Spacing 盤古之白",
 		"description": "Add spaces between CJK and Latin characters (pangu spacing). Show them in the viewer with CSS text-autospace (normal or emulated replace) or pangu.js, or write them into the note with one click, Markdown-aware and undoable with Ctrl+Z.",
 		"author": "IvanaGyro",
@@ -12722,8 +12726,8 @@
 		"promo_tile": {
 			"src": "assets/promo-tile.png"
 		},
-		"_publish_hash": "sha256:1b9a8216ab2c43608771df440c57417b89399da714253da5cda5883398fbc1dc",
-		"_publish_commit": "master:ec31ea754d747f4e85485d87a1b8ddcdfa1604c0eab2b8685e14ff5a3edf5575",
+		"_publish_hash": "sha256:60889f36c5e4fe5cf87c1910c92a86a6d92d810e8b0e0323112abb1a527e2b5b",
+		"_publish_commit": "master:29ca3ae6ca1d351cb94274f36ef027b42f93048d1dbdd495e7ef285e470f30c6",
 		"_npm_package_name": "joplin-plugin-pangu"
 	},
 	"io.github.nand0san.llm-text-cleaner": {
