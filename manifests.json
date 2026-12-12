@@ -12786,5 +12786,35 @@
 			"productivity"
 		],
 		"_npm_package_name": "joplin-plugin-luroa-studio"
+	},
+	"io.github.notdirk.insert-timestamp": {
+		"manifest_version": 1,
+		"id": "io.github.notdirk.insert-timestamp",
+		"app_min_version": "3.7",
+		"version": "1.0.0",
+		"name": "Insert Timestamp",
+		"description": "Inserts a compact timestamp like 2026-12-11-14-35-07 at the cursor. Toolbar button, Ctrl+Alt+D, Edit menu. Format configurable.",
+		"author": "notDIRK",
+		"homepage_url": "https://github.com/notDIRK/joplin-plugin-insert-timestamp",
+		"repository_url": "https://github.com/notDIRK/joplin-plugin-insert-timestamp",
+		"keywords": [
+			"timestamp",
+			"date",
+			"time",
+			"insert"
+		],
+		"categories": [
+			"editor"
+		],
+		"platforms": [
+			"desktop",
+			"mobile"
+		],
+		"screenshots": [],
+		"icons": {},
+		"promo_tile": {},
+		"_publish_hash": "sha256:ed55460ccbd01d75712ef3477eaadd6bcc33e52d159617dd9c9f3559795c28b0",
+		"_publish_commit": "",
+		"_npm_package_name": "joplin-plugin-insert-timestamp"
 	}
 }
