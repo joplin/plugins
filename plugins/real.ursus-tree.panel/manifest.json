@@ -1,8 +1,8 @@
 {
 	"manifest_version": 1,
 	"id": "real.ursus-tree.panel",
-	"app_min_version": "3.0",
-	"version": "1.0.3",
+	"app_min_version": "3.2",
+	"version": "1.1.0",
 	"name": "Tree Panel",
 	"description": "Obsidian-like file explorer for Joplin: notebooks and notes in one collapsible tree that replaces both the sidebar and the note list, so your notes get more room.",
 	"author": "Real.Ursus",
@@ -17,7 +17,8 @@
 		"notes",
 		"explorer",
 		"file tree",
-		"navigation"
+		"navigation",
+		"recent notes"
 	],
 	"categories": [
 		"appearance",
@@ -26,16 +27,20 @@
 	],
 	"screenshots": [
 		{
-			"src": "screenshots/Tree Panel.png",
-			"label": "Notebooks and notes in one tree"
-		},
-		{
 			"src": "screenshots/Tree Panel - Icons Option.png",
-			"label": "Notebook icons"
+			"label": "Notebooks and notes in one tree, with notebook icons and note counts"
 		},
 		{
-			"src": "screenshots/Tree Panel - Actions.png",
-			"label": "Context menu actions"
+			"src": "screenshots/Tree Panel - Vanilla Option.png",
+			"label": "The same tree without notebook icons"
+		},
+		{
+			"src": "screenshots/Tree Panel - Notebook Actions.png",
+			"label": "Notebook actions: new note, new to-do, new sub-notebook, edit notebook, rename, move, export, delete"
+		},
+		{
+			"src": "screenshots/Tree Panel - Note Actions.png",
+			"label": "Note actions: open in new window, external editing, rename, move, duplicate, switch to to-do, edit tags, copy links, export, note properties, delete"
 		},
 		{
 			"src": "screenshots/Tree Panel - Sync.png",
@@ -63,7 +68,7 @@
 	"platforms": [
 		"desktop"
 	],
-	"_publish_hash": "sha256:efc1cab123e2ae420b85d0015484febc0ee0fa96f5b4c3d6a289b941afcd0d7c",
-	"_publish_commit": "main:4e05475e3801ca29727ebe67f467ac4721a8e696",
+	"_publish_hash": "sha256:cd559244ee5e32b3725a11dfc84248be6b7b173a28648aef8bdd5e28da36cdb3",
+	"_publish_commit": "main:93fbb65973ca093cbacd3b065863f42cf7c5bfdd",
 	"_npm_package_name": "joplin-plugin-tree-panel"
 }
