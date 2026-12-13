@@ -12376,7 +12376,7 @@
 		"id": "joplin-plugin-temp-notes",
 		"app_min_version": "3.0",
 		"app_min_version_mobile": "3.0",
-		"version": "0.2.0",
+		"version": "0.2.1",
 		"name": "Temp Notes",
 		"description": "Set a self-destruct date and time on notes and to-dos. At the deadline the note is moved to the trash (default) or deleted permanently. Fully local.",
 		"author": "al3xg0r",
@@ -12424,8 +12424,8 @@
 			"desktop",
 			"mobile"
 		],
-		"_publish_hash": "sha256:db969e840124b586cbee3440847712d1ae91f7f58ae11589f747bafccddee745",
-		"_publish_commit": "main:b05e7af03bc78de68a32e14557ab47d7e068947e",
+		"_publish_hash": "sha256:b7d51dc3e3b8caeaf2aeceee98f000ead1e8fad5f0d7d1b30a388cca01809ead",
+		"_publish_commit": "main:3ab69d73448d14eddbe660f4ab767f716fea3fbd",
 		"_npm_package_name": "joplin-plugin-temp-notes"
 	},
 	"com.getyoutubetranscript.joplin": {
