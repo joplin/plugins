@@ -2507,7 +2507,7 @@
 			"desktop",
 			"mobile"
 		],
-		"version": "0.14.2",
+		"version": "0.15.0",
 		"name": "Jarvis",
 		"description": "Joplin AI assistant running a very intelligent system (GPT, Claude, Gemini, Ollama, Hugging Face, ...), including: related notes (semantic search), chat with LLMs and your notes, prompt templates, auto-tags and more.",
 		"author": "Alon Diament",
@@ -2520,8 +2520,8 @@
 			"search",
 			"productivity"
 		],
-		"_publish_hash": "sha256:6c2f67711dfaf194541cfcd24b56bb4a1a84eabfccc333c72cc03ead844afc5c",
-		"_publish_commit": "master:adad6d3f8f26cbedb5d27d31a18b3d61ec86c5b8",
+		"_publish_hash": "sha256:1a47267947a13b44487e90dfc98c71506880a7136cedd1c59f9ea396248f30a3",
+		"_publish_commit": "master:27c639c84903f0fb5604b2201ff492dcd697b595",
 		"_npm_package_name": "joplin-plugin-jarvis"
 	},
 	"albert.joplin.plugin7": {
