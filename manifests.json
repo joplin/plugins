@@ -3554,7 +3554,7 @@
 			"desktop",
 			"mobile"
 		],
-		"version": "2.13.0",
+		"version": "2.13.1",
 		"name": "Inline Tag Navigator",
 		"description": "Type inline tags or frontmatter in the note editor. View your tagged paragraphs and tasks / TODOs in a search panel, or in a generated note / kanban. Build a table view / database from notes and tags. Convert between Obsidian tags and Joplin tags.",
 		"author": "Alon Diament",
@@ -3572,8 +3572,8 @@
 		],
 		"screenshots": [],
 		"icons": {},
-		"_publish_hash": "sha256:2d7a1746935b2284b9915dcdd594e59c3bd791967ea9caec7727c2d548365019",
-		"_publish_commit": "main:e2acd991552bc2ca6830ee2274371a64cd8f3afe",
+		"_publish_hash": "sha256:778d022027d8cc39b40d623458a1257d63fadef303b7d95485c5d722e6f1884c",
+		"_publish_commit": "main:51c2f34e11dc373f73fc4ab1a675e93066778367",
 		"_npm_package_name": "joplin-plugin-tag-navigator"
 	},
 	"com.Plugin.ToWebSearchEngine": {
