@@ -12916,5 +12916,56 @@
 		"_publish_hash": "sha256:5cf3d7629266af904c10ebc5409ea461b061bb95b00b06305a73e1314cee08a6",
 		"_publish_commit": "main:4b2283d94d7ea2fe9c923facefcdecd9967788f0",
 		"_npm_package_name": "joplin-plugin-md-syntax-aliases"
+	},
+	"io.github.notdirk.notebook-multitool": {
+		"manifest_version": 1,
+		"id": "io.github.notdirk.notebook-multitool",
+		"app_min_version": "3.7",
+		"version": "0.1.1",
+		"name": "Notebook Multitool",
+		"description": "Notebook order, favorites and colors that sync to all your devices. A notebook tree with drag and drop, keyboard control and undo.",
+		"author": "notDIRK",
+		"homepage_url": "https://github.com/notDIRK/joplin-plugin-notebook-multitool",
+		"repository_url": "https://github.com/notDIRK/joplin-plugin-notebook-multitool",
+		"keywords": [
+			"notebooks",
+			"tree",
+			"custom order",
+			"sort",
+			"favorites",
+			"colors",
+			"sync",
+			"drag and drop",
+			"onenote"
+		],
+		"categories": [
+			"productivity"
+		],
+		"platforms": [
+			"desktop"
+		],
+		"screenshots": [
+			{
+				"src": "images/screenshot-tree.png",
+				"label": "Your own notebook order, colors and favorites in the panel (right), synced to all devices. Joplin's sidebar (left) sorts by name only."
+			},
+			{
+				"src": "images/screenshot-menu.png",
+				"label": "Right click: add to favorites, pick a color for a notebook and its sub-notebooks"
+			}
+		],
+		"icons": {
+			"16": "images/icon16.png",
+			"32": "images/icon32.png",
+			"48": "images/icon48.png",
+			"128": "images/icon128.png"
+		},
+		"promo_tile": {
+			"src": "images/promo_tile.png",
+			"label": "Notebook Multitool: your notebook order, favorites and colors, synced to every device"
+		},
+		"_publish_hash": "sha256:b1c8d18f36a4e689eb4171eec8ef26c4b344fa652776150c8ba86d7ed0fda65e",
+		"_publish_commit": "master:88b6ece6bf645f2da67308af8a1f92667bb57bb8",
+		"_npm_package_name": "joplin-plugin-notebook-multitool"
 	}
 }
