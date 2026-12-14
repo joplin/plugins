@@ -12900,7 +12900,11 @@
 		"manifest_version": 1,
 		"id": "xyz.sysescool.markdown-syntax-aliases",
 		"app_min_version": "3.7",
-		"version": "1.0.0",
+		"platforms": [
+			"desktop",
+			"mobile"
+		],
+		"version": "1.0.1",
 		"name": "Md Syntax Aliases",
 		"description": "Customize alternative characters for Markdown syntax to improve multilingual typing compatibility.",
 		"author": "sysescool",
@@ -12913,8 +12917,8 @@
 		"screenshots": [],
 		"icons": {},
 		"promo_tile": {},
-		"_publish_hash": "sha256:5cf3d7629266af904c10ebc5409ea461b061bb95b00b06305a73e1314cee08a6",
-		"_publish_commit": "main:4b2283d94d7ea2fe9c923facefcdecd9967788f0",
+		"_publish_hash": "sha256:75309bda9726e526be000fb99b3b16565077ae3d2505b7c2f943c27ee4b47fb1",
+		"_publish_commit": "main:89e9668cde493a56a917bada73a13719d70f2647",
 		"_npm_package_name": "joplin-plugin-md-syntax-aliases"
 	},
 	"io.github.notdirk.notebook-multitool": {
