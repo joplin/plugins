@@ -2,9 +2,9 @@
 	"manifest_version": 1,
 	"id": "io.github.notdirk.notebook-multitool",
 	"app_min_version": "3.7",
-	"version": "0.1.1",
+	"version": "0.4.0",
 	"name": "Notebook Multitool",
-	"description": "Notebook order, favorites and colors that sync to all your devices. A notebook tree with drag and drop, keyboard control and undo.",
+	"description": "Notebook tree with subpages (notes below notes), tags as a tree, synced virtual notebooks (saved searches) and combining notes by drag and drop; order, favorites, colors, icons and subpages sync to all your devices. Optional: notDIRK dark/light style and a timestamp stamp (desktop and mobile).",
 	"author": "notDIRK",
 	"homepage_url": "https://github.com/notDIRK/joplin-plugin-notebook-multitool",
 	"repository_url": "https://github.com/notDIRK/joplin-plugin-notebook-multitool",
@@ -17,15 +17,36 @@
 		"colors",
 		"sync",
 		"drag and drop",
-		"onenote"
+		"onenote",
+		"dark mode",
+		"theme",
+		"timestamp",
+		"date",
+		"tags",
+		"virtual notebooks",
+		"saved search",
+		"combine notes",
+		"subpages",
+		"notes hierarchy",
+		"filter",
+		"icons"
 	],
 	"categories": [
 		"productivity"
 	],
 	"platforms": [
-		"desktop"
+		"desktop",
+		"mobile"
 	],
 	"screenshots": [
+		{
+			"src": "images/screenshot-sidebar.png",
+			"label": "Notebook Multitool instead of Joplin's sidebar: synced order, colors, icons and favorites, notes, a virtual notebook and tags as a tree (notDIRK style, dark)"
+		},
+		{
+			"src": "images/screenshot-subpages.png",
+			"label": "Subpages: notes below notes in the panel. Drop a note onto another one to insert it as a subpage or combine both; tags show the path of a subpage. Stored with the notebook, synced without conflict copies."
+		},
 		{
 			"src": "images/screenshot-tree.png",
 			"label": "Your own notebook order, colors and favorites in the panel (right), synced to all devices. Joplin's sidebar (left) sorts by name only."
@@ -33,6 +54,10 @@
 		{
 			"src": "images/screenshot-menu.png",
 			"label": "Right click: add to favorites, pick a color for a notebook and its sub-notebooks"
+		},
+		{
+			"src": "images/screenshot-style-dark.png",
+			"label": "Optional notDIRK style (dark): near-black, cyan and magenta, headings in the notebook's colour"
 		}
 	],
 	"icons": {
@@ -45,7 +70,7 @@
 		"src": "images/promo_tile.png",
 		"label": "Notebook Multitool: your notebook order, favorites and colors, synced to every device"
 	},
-	"_publish_hash": "sha256:b1c8d18f36a4e689eb4171eec8ef26c4b344fa652776150c8ba86d7ed0fda65e",
-	"_publish_commit": "master:88b6ece6bf645f2da67308af8a1f92667bb57bb8",
+	"_publish_hash": "sha256:e17e462164363e6c1097541fbde6988d2a972c9d23f7c527fe4be3d9fb40b582",
+	"_publish_commit": "master:8015c019bb597e8df776cbcd76c3818275841cb3",
 	"_npm_package_name": "joplin-plugin-notebook-multitool"
 }
