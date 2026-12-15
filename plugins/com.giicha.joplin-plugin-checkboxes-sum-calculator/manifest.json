@@ -2,7 +2,7 @@
 	"manifest_version": 1,
 	"id": "com.giicha.joplin-plugin-checkboxes-sum-calculator",
 	"app_min_version": "3.7",
-	"version": "1.0.32",
+	"version": "1.1.1",
 	"name": "Checkbox Sum Calculator",
 	"description": "Summing up all numbers in strings, rows or cells with checked checkboxes.",
 	"author": "giicha",
@@ -39,7 +39,7 @@
 		"src": "images/CSC_Promo.png",
 		"label": "Checkbox Sum Calculator"
 	},
-	"_publish_hash": "sha256:37a3bf21733ea6826a757bdd2788b7518345f1b1ff5c4dd570464de206ca7781",
-	"_publish_commit": "master:f970c5ae020d63e536d7eae1882305b680f037cc",
+	"_publish_hash": "sha256:69f0b0964ef018fac85ade5f3c10ebdc70ca719eda368b955146d4d449f46b1c",
+	"_publish_commit": "master:46d1071525119be411cf1ff36b5584b869e16600",
 	"_npm_package_name": "joplin-plugin-checkboxes-sum-calculator"
 }
