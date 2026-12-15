@@ -1,0 +1,18 @@
+{
+	"manifest_version": 1,
+	"id": "io.github.brentwongca.move-with-path",
+	"app_min_version": "2.14",
+	"version": "1.2.1",
+	"name": "Move to notebook (full path)",
+	"description": "Move notes and notebooks by searching full notebook paths.",
+	"platforms": [
+		"desktop"
+	],
+	"author": "brentwongca",
+	"categories": [
+		"productivity"
+	],
+	"homepage_url": "https://github.com/brentwongca/Joplin/tree/main/move-with-path",
+	"repository_url": "https://github.com/brentwongca/Joplin",
+	"_npm_package_name": "joplin-plugin-move-with-path"
+}
