@@ -1,0 +1,43 @@
+{
+	"manifest_version": 1,
+	"id": "com.landi.noteListSnip",
+	"app_min_version": "3.0",
+	"version": "1.0.2",
+	"name": "Note list (Title · Date · Snippet)",
+	"description": "Title (bold, left) · created date (Apple Notes style, right) · snippet on the next line.",
+	"author": "justin",
+	"homepage_url": "https://launchmill.app/demo/joplin-note-list-snip/",
+	"repository_url": "https://git.landi.co.kr/launchmill/lm-joplin-note-list-snip",
+	"keywords": [
+		"note-list",
+		"snippet",
+		"created-date",
+		"appearance"
+	],
+	"categories": [
+		"appearance"
+	],
+	"screenshots": [
+		{
+			"src": "https://git.landi.co.kr/launchmill/lm-joplin-note-list-snip/raw/branch/main/images/screenshot-dark.jpg",
+			"label": "Note list style in dark theme — title, created date, and snippet"
+		},
+		{
+			"src": "https://git.landi.co.kr/launchmill/lm-joplin-note-list-snip/raw/branch/main/images/screenshot-light.jpg",
+			"label": "Note list style in light theme — title, created date, and snippet"
+		}
+	],
+	"icons": {
+		"16": "images/icon16.png",
+		"32": "images/icon32.png",
+		"48": "images/icon48.png",
+		"128": "images/icon128.png"
+	},
+	"promo_tile": {
+		"src": "https://git.landi.co.kr/launchmill/lm-joplin-note-list-snip/raw/branch/main/images/promo_tile.jpg",
+		"label": "Title · Date · Snippet — note list style for Joplin"
+	},
+	"_publish_hash": "sha256:fca4fb031584550f0c444c809ee16e45dbdb374d496b22412a1505123d1fd263",
+	"_publish_commit": "main:a607f53a339d739f14becf00a391c2f9406029d2",
+	"_npm_package_name": "joplin-plugin-note-list-snip"
+}
