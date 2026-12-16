@@ -13096,5 +13096,36 @@
 		"_publish_hash": "sha256:5413821a358225eac53e9c0fc6002f1271154a20567ab3d13a1f66c2e0a4759d",
 		"_publish_commit": "main:0ececbe771ee1b951a7d7b83943d90fa1746a9ac",
 		"_npm_package_name": "joplin-plugin-jar-tracker"
+	},
+	"io.github.advityamittal.ai-alt-text": {
+		"manifest_version": 1,
+		"id": "io.github.advityamittal.ai-alt-text",
+		"app_min_version": "3.2",
+		"version": "0.26.1",
+		"name": "AI Alt Text",
+		"description": "A vision model you choose writes alt text for the images in your notes, so screen readers can describe them and semantic search can find them.",
+		"author": "Advitya Mittal",
+		"homepage_url": "https://github.com/advityamittal/joplin-ai-image-alt-text",
+		"repository_url": "https://github.com/advityamittal/joplin-ai-image-alt-text",
+		"keywords": [
+			"alt text",
+			"accessibility",
+			"images",
+			"ai",
+			"ollama",
+			"vision"
+		],
+		"categories": [
+			"productivity",
+			"integrations"
+		],
+		"screenshots": [],
+		"icons": {},
+		"promo_tile": {},
+		"platforms": [
+			"desktop"
+		],
+		"_publish_hash": "sha256:6cab76354d54d0bada487820416df8650a9788da7c2837a2ea556c18c609d953",
+		"_npm_package_name": "joplin-plugin-ai-alt-text"
 	}
 }
