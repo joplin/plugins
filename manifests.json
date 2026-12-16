@@ -13053,5 +13053,48 @@
 		"homepage_url": "https://github.com/brentwongca/Joplin/tree/main/move-with-path",
 		"repository_url": "https://github.com/brentwongca/Joplin",
 		"_npm_package_name": "joplin-plugin-move-with-path"
+	},
+	"com.biomixa.jar-tracker": {
+		"manifest_version": 1,
+		"id": "com.biomixa.jar-tracker",
+		"app_min_version": "3.0",
+		"version": "1.0.0",
+		"name": "Jar Tracker",
+		"description": "Write a small ```jar block in a note and see when an opened jar of powder, coffee or pills runs out, when to reorder, and whether it will pass its best-by date first. Works offline. Arithmetic only, no dosing advice.",
+		"author": "BIOMIXA",
+		"homepage_url": "https://biomixa.com/",
+		"repository_url": "https://github.com/biomixa/joplin-plugin-jar-tracker",
+		"keywords": [
+			"pantry",
+			"supplements",
+			"expiration date",
+			"best by",
+			"reorder",
+			"inventory",
+			"kitchen"
+		],
+		"categories": [
+			"productivity",
+			"viewer"
+		],
+		"screenshots": [
+			{
+				"src": "images/screenshot.png",
+				"label": "Two jar blocks rendered in a note: one will run out first, the other will pass its best-by date first"
+			}
+		],
+		"icons": {
+			"16": "images/icon-16.png",
+			"32": "images/icon-32.png",
+			"48": "images/icon-48.png",
+			"128": "images/icon-128.png"
+		},
+		"promo_tile": {
+			"src": "images/promo-tile.png",
+			"label": "Jar Tracker for Joplin"
+		},
+		"_publish_hash": "sha256:5413821a358225eac53e9c0fc6002f1271154a20567ab3d13a1f66c2e0a4759d",
+		"_publish_commit": "main:0ececbe771ee1b951a7d7b83943d90fa1746a9ac",
+		"_npm_package_name": "joplin-plugin-jar-tracker"
 	}
 }
