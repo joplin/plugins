@@ -2,7 +2,7 @@
 	"manifest_version": 1,
 	"id": "io.github.pmslava.excalidraw",
 	"app_min_version": "3.3",
-	"version": "3.0.3",
+	"version": "3.0.4",
 	"name": "Excalidraw",
 	"description": "Excalidraw drawings in your notes: create and edit hand-drawn sketches, diagrams and whiteboards without leaving Joplin, with light and dark theme support and editing straight from the editor. Continuation of joplin-excalidraw-v2 (neagix) and joplin-excalidraw (artikell).",
 	"author": "pmslava",
@@ -33,7 +33,7 @@
 			"label": "The hover toolbar on a drawing in the note viewer"
 		}
 	],
-	"_publish_hash": "sha256:5f5ffad8f41c1ac83ed5392e433506b6ad97e5450b1c30a00d6d55421ab00f2c",
-	"_publish_commit": "master:7245f1c60664cec390314199f2c3dbe2f0b11dd7",
+	"_publish_hash": "sha256:c9f576b4112f8663fd48987c5a7efa3bb8235969fba95433f33b6a35116971ef",
+	"_publish_commit": "master:4e57da8a7e2071cf41e681076ef2a050bb53cbd1",
 	"_npm_package_name": "joplin-plugin-excalidraw"
 }
