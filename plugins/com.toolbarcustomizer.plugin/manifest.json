@@ -2,7 +2,7 @@
 	"manifest_version": 1,
 	"id": "com.toolbarcustomizer.plugin",
 	"app_min_version": "3.6",
-	"version": "0.1.7",
+	"version": "0.2.10",
 	"platforms": [
 		"desktop"
 	],
@@ -22,7 +22,7 @@
 		"superscript",
 		"subscript"
 	],
-	"_publish_hash": "sha256:a52df8beb9e1d44c83fd9f540ff7c22826f2ad23e3e21ba9826502eaa4db8b02",
-	"_publish_commit": "main:56dedbca0ff351b330425bf4536444678f420de7",
+	"_publish_hash": "sha256:51874cd405d0356915c8f8d0038fcd1354e60546de278de71f8ae950ba31bc4f",
+	"_publish_commit": "main:29ec955d75bb4fb174e38e3b02a7945a33a58922",
 	"_npm_package_name": "joplin-plugin-toolbar-customizer"
 }
