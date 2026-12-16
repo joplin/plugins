@@ -5240,7 +5240,7 @@
 		"manifest_version": 1,
 		"id": "de.pernpas.joplin.markdown.emoji.autocomplete",
 		"app_min_version": "3.3",
-		"version": "1.1.0",
+		"version": "1.2.0",
 		"name": "Markdown Emoji Autocomplete",
 		"description": "This plugin provides an autocomplete feature for emojis in Joplin's Markdown editor.",
 		"author": "Stefan Pernpaintner",
@@ -5259,8 +5259,8 @@
 		"screenshots": [],
 		"icons": {},
 		"promo_tile": {},
-		"_publish_hash": "sha256:ea61bca59c233cb402b0708871e0cd0ee0c8a4880de6767af898eab462aaefc0",
-		"_publish_commit": "publish-v1.1.0:51dbf1b22244ed964f4ce663603477708c1c9daa",
+		"_publish_hash": "sha256:aa1ac67fbc948aa94bd63b5a383724ff8765b0177d0fd25624e7e19b67dcf24a",
+		"_publish_commit": "main:707c0d267f3a4f40603b2f8ed74e37333739a3d9",
 		"_npm_package_name": "joplin-plugin-markdown-emoji-autocompletion"
 	},
 	"com.plugin.resizePreview": {
