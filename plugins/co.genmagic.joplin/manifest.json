@@ -5,7 +5,7 @@
 	"platforms": [
 		"desktop"
 	],
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"name": "GenMagic",
 	"description": "Generate an image from a prompt or read a note aloud, saved as an attachment in the note. 60+ AI image models with each price shown first, and natural voices. Pay per use with a GenMagic account.",
 	"author": "GenMagic",
@@ -28,7 +28,7 @@
 		"128": "icons/icon128.png"
 	},
 	"promo_tile": {},
-	"_publish_hash": "sha256:4f3f139c0a7a7bdcc2603dfea3ec933890a8243ec2b311c33c8db244a77fe9a2",
-	"_publish_commit": "main:75d0c67352210ff5e9b4a231828e3824c1636dec",
+	"_publish_hash": "sha256:f8f1bed73acef4ad165d2d4a9921b894b4ae50668f2406efac113829abb88eaf",
+	"_publish_commit": "main:5c79fe20ed1519246c8865174668009ca1f41558",
 	"_npm_package_name": "joplin-plugin-genmagic"
 }
