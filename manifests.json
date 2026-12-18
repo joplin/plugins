@@ -13199,5 +13199,34 @@
 		"_publish_hash": "sha256:2c45d77fbb0ffaa926667047314bb173dd2411960fd640478a197960604a45e2",
 		"_publish_commit": "main:f87094cff5caa7e64b01002c3a5133cfe5a2408e",
 		"_npm_package_name": "joplin-plugin-kutt"
+	},
+	"ru.drakonlab.dataview": {
+		"manifest_version": 1,
+		"id": "ru.drakonlab.dataview",
+		"app_min_version": "3.0",
+		"app_min_version_mobile": "3.0.3",
+		"version": "0.5.0",
+		"name": "Dataview",
+		"description": "Dataview-style dynamic views: ```dataview query blocks (TABLE with WHERE/SORT/LIMIT) over inline fields and frontmatter. Desktop and mobile.",
+		"author": "drakon29",
+		"homepage_url": "https://github.com/DRAKON29/joplin-plugin-dataview#readme",
+		"repository_url": "https://github.com/DRAKON29/joplin-plugin-dataview",
+		"platforms": [
+			"desktop",
+			"mobile"
+		],
+		"keywords": [
+			"dataview",
+			"query",
+			"table"
+		],
+		"categories": [
+			"productivity"
+		],
+		"screenshots": [],
+		"icons": {},
+		"promo_tile": {},
+		"_publish_hash": "sha256:386523f18ca6457f501c35e490fb4f8ff45e6164f776454aa8f8a3bb08445686",
+		"_publish_commit": "main:8de9ef60767bfe8cc602f8a62ba36e1e708d6c4e"
 	}
 }
