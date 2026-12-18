@@ -13110,7 +13110,7 @@
 		"manifest_version": 1,
 		"id": "io.github.advityamittal.ai-alt-text",
 		"app_min_version": "3.2",
-		"version": "0.26.1",
+		"version": "0.26.2",
 		"name": "AI Alt Text",
 		"description": "A vision model you choose writes alt text for the images in your notes, so screen readers can describe them and semantic search can find them.",
 		"author": "Advitya Mittal",
@@ -13134,7 +13134,7 @@
 		"platforms": [
 			"desktop"
 		],
-		"_publish_hash": "sha256:6cab76354d54d0bada487820416df8650a9788da7c2837a2ea556c18c609d953",
+		"_publish_hash": "sha256:f5398fb32a31913db73dda83d918f1440819412ca9ce3697782d4dd7b05e476d",
 		"_npm_package_name": "joplin-plugin-ai-alt-text"
 	},
 	"com.landi.noteListSnip": {
