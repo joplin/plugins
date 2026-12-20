@@ -15,14 +15,14 @@
 		"desktop",
 		"mobile"
 	],
-	"version": "1.4.3",
+	"version": "1.4.4",
 	"keywords": [
 		"habit",
 		"tracker",
 		"heatmap",
 		"productivity"
 	],
-	"_publish_hash": "sha256:f0594beab9a7661059dab188363ca57e91ccdf63cf526b70481edf00492cb71c",
-	"_publish_commit": "master:6533cd8ac5892d739ab698ee6ecb87978cc7a4e0",
+	"_publish_hash": "sha256:cd0556d35ffafbb62f10d59c0ae9d4c71143131b2a1746388ad0ced93478607f",
+	"_publish_commit": "master:34ac3c43db6827a0f7a0fdced63b0709935e27f3",
 	"_npm_package_name": "joplin-plugin-habit-tracker"
 }
