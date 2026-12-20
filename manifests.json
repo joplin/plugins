@@ -13276,5 +13276,28 @@
 		"_publish_hash": "sha256:75b8df7e1256d46de2364fc49b55f6c4e8de2bf578d3232a692bdcc640dd079f",
 		"_publish_commit": "main:8de9ef60767bfe8cc602f8a62ba36e1e708d6c4e",
 		"_npm_package_name": "joplin-plugin-dataview"
+	},
+	"org.lexweave.lookup": {
+		"manifest_version": 1,
+		"id": "org.lexweave.lookup",
+		"app_min_version": "3.7",
+		"version": "0.2.7",
+		"name": "LexWeave Lookup",
+		"description": "Don't know an English word in your note? Double-click it (in the editor, then click the icon beside it): its meaning in this sentence, in your language, with IPA. Uses your own AI key (Gemini, OpenAI or Claude).",
+		"author": "LexWeave",
+		"homepage_url": "https://lexweave.org",
+		"keywords": [
+			"english",
+			"dictionary",
+			"translation",
+			"language learning",
+			"ipa"
+		],
+		"platforms": [
+			"desktop"
+		],
+		"_publish_hash": "sha256:3a47ac50654e5a860ed551aefaf8146fe209eca79cb27fb89db6461a67689eff",
+		"_publish_commit": "main:f6b7d8156ab99715d3145499d6cfc0898baf3aef",
+		"_npm_package_name": "joplin-plugin-lexweave-lookup"
 	}
 }
