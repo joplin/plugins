@@ -13304,8 +13304,13 @@
 		"manifest_version": 1,
 		"id": "smiles-codeblocks",
 		"app_min_version": "3.7",
-		"version": "1.0.0",
+		"app_min_version_mobile": "3.7",
+		"version": "1.0.1",
 		"name": "SMILES Codeblocks",
+		"platforms": [
+			"desktop",
+			"mobile"
+		],
 		"description": "Draw molecules using SMILES notation in fenced code blocks. Supports drawing options, labels and multi-molecule layouts.",
 		"author": "Tim Adams",
 		"homepage_url": "https://github.com/timadams0/smiles-codeblocks",
@@ -13327,8 +13332,8 @@
 		],
 		"icons": {},
 		"promo_tile": {},
-		"_publish_hash": "sha256:ed8d084afaf7a2462b401e6da2d0e286517b5faf98e9204d4c3b3621fe28d13f",
-		"_publish_commit": "master:c4995ea3b1edb619aaa161101faa92662246a6f7",
+		"_publish_hash": "sha256:513c830ce96505ff18be65330769548bc8224bd5d4516538c26bd82978ef86b3",
+		"_publish_commit": "master:4a26213bcf0616e79b575406b0e09c222b236f29",
 		"_npm_package_name": "joplin-plugin-smiles-codeblocks"
 	}
 }
