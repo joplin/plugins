@@ -1,0 +1,27 @@
+{
+	"manifest_version": 1,
+	"id": "com.tarostarot.daily-tarot",
+	"app_min_version": "2.8",
+	"version": "1.0.0",
+	"name": "Taro's Tarot Daily Journal",
+	"description": "Insert deterministic daily tarot cards, three-card spreads, and offline 78-card Rider-Waite-Smith meanings into Joplin notes.",
+	"author": "Taro's Tarot",
+	"homepage_url": "https://tarostarot.com/developers",
+	"repository_url": "https://github.com/TaroSchenker/joplin-plugin-taros-tarot",
+	"keywords": [
+		"tarot",
+		"journaling",
+		"daily-note",
+		"markdown"
+	],
+	"categories": [
+		"personal knowledge management",
+		"productivity"
+	],
+	"platforms": [
+		"desktop"
+	],
+	"_publish_hash": "sha256:43dc102bc36ce66d24cbeb814731a904ee8df4abd9605a5fec8c862cacbbdb0d",
+	"_publish_commit": "98cc02dc2441914694e5de022caca4574125a93a",
+	"_npm_package_name": "joplin-plugin-taros-tarot"
+}
