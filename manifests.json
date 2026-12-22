@@ -13399,5 +13399,54 @@
 		"_publish_hash": "sha256:ef5aed735f10c4bc634a8824dc8f2d2c2308be5870bb0b2b36f2783a1969f209",
 		"_publish_commit": "main:485bd5379f14d0b387614e94f263a18a3e28071c",
 		"_npm_package_name": "joplin-plugin-supabird"
+	},
+	"com.tensorust.throng-discover": {
+		"manifest_version": 1,
+		"id": "com.tensorust.throng-discover",
+		"app_min_version": "3.5",
+		"version": "1.0.2",
+		"name": "Documentary for This Note (Throng Discover)",
+		"description": "A side panel with a one-minute documentary that fits the open note: space, history, nature, science, art. Notes are read on your computer only. Add the film to the note with one click.",
+		"author": "Tensorust LLC",
+		"homepage_url": "https://discover.tensorust.com/?via=joplin",
+		"repository_url": "",
+		"keywords": [
+			"documentary",
+			"video",
+			"learning",
+			"study",
+			"education",
+			"history",
+			"science"
+		],
+		"categories": [
+			"integrations",
+			"viewer"
+		],
+		"platforms": [
+			"desktop"
+		],
+		"screenshots": [
+			{
+				"src": "https://cdn.jsdelivr.net/npm/joplin-plugin-throng-discover@1/screenshots/1.jpg",
+				"label": "The panel beside a note, with a film that fits it"
+			},
+			{
+				"src": "https://cdn.jsdelivr.net/npm/joplin-plugin-throng-discover@1/screenshots/2.jpg",
+				"label": "The film plays in the panel, with captions"
+			},
+			{
+				"src": "https://cdn.jsdelivr.net/npm/joplin-plugin-throng-discover@1/screenshots/3.jpg",
+				"label": "Add to note: the film plays inside the note"
+			}
+		],
+		"icons": {},
+		"promo_tile": {
+			"src": "https://cdn.jsdelivr.net/npm/joplin-plugin-throng-discover@1/screenshots/tile.png",
+			"label": "A film that fits your note"
+		},
+		"_publish_hash": "sha256:75d94e3972fd37e5a798e0e34dd7166feba5ae2134937ecbf6c57b4177ea81e4",
+		"_publish_commit": "",
+		"_npm_package_name": "joplin-plugin-throng-discover"
 	}
 }
