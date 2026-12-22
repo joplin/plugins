@@ -13362,5 +13362,42 @@
 		"_publish_hash": "sha256:43dc102bc36ce66d24cbeb814731a904ee8df4abd9605a5fec8c862cacbbdb0d",
 		"_publish_commit": "98cc02dc2441914694e5de022caca4574125a93a",
 		"_npm_package_name": "joplin-plugin-taros-tarot"
+	},
+	"io.supabird.joplin": {
+		"manifest_version": 1,
+		"id": "io.supabird.joplin",
+		"app_min_version": "3.7",
+		"version": "1.0.0",
+		"name": "SupaBird",
+		"description": "Send the current note or selected text to SupaBird as a draft, to your next free slot or for a chosen time.",
+		"author": "SupaBird",
+		"homepage_url": "https://supabird.io",
+		"repository_url": "https://github.com/Farid18baku/joplin-plugin-supabird",
+		"keywords": [
+			"supabird",
+			"social media",
+			"scheduler",
+			"drafts",
+			"x",
+			"linkedin",
+			"threads",
+			"bluesky"
+		],
+		"categories": [
+			"productivity",
+			"integrations"
+		],
+		"icons": {
+			"16": "images/icon-16.png",
+			"32": "images/icon-32.png",
+			"48": "images/icon-48.png",
+			"128": "images/icon-128.png"
+		},
+		"platforms": [
+			"desktop"
+		],
+		"_publish_hash": "sha256:ef5aed735f10c4bc634a8824dc8f2d2c2308be5870bb0b2b36f2783a1969f209",
+		"_publish_commit": "main:485bd5379f14d0b387614e94f263a18a3e28071c",
+		"_npm_package_name": "joplin-plugin-supabird"
 	}
 }
