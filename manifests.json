@@ -13448,5 +13448,47 @@
 		"_publish_hash": "sha256:bd32b220954d9586152e8dfd688e831fe0851b68d1763ad39e3ce0c800d262d9",
 		"_publish_commit": "",
 		"_npm_package_name": "joplin-plugin-throng-discover"
+	},
+	"com.biomixa.kitchen-grams": {
+		"manifest_version": 1,
+		"id": "com.biomixa.kitchen-grams",
+		"app_min_version": "3.0",
+		"version": "1.0.0",
+		"name": "Kitchen Grams",
+		"description": "Write a recipe in cups and spoons inside a ```grams block and see each line in grams, with a total. Scale a batch up or down, add your own ingredient weights. Works offline.",
+		"author": "BIOMIXA",
+		"homepage_url": "https://biomixa.com/",
+		"keywords": [
+			"recipe",
+			"cooking",
+			"baking",
+			"grams",
+			"cups",
+			"unit conversion",
+			"kitchen"
+		],
+		"categories": [
+			"productivity",
+			"viewer"
+		],
+		"screenshots": [
+			{
+				"src": "images/screenshot.png",
+				"label": "A muffin recipe written in cups, shown with grams for each line and a total"
+			}
+		],
+		"icons": {
+			"16": "images/icon-16.png",
+			"32": "images/icon-32.png",
+			"48": "images/icon-48.png",
+			"128": "images/icon-128.png"
+		},
+		"promo_tile": {
+			"src": "images/promo-tile.png",
+			"label": "Kitchen Grams for Joplin"
+		},
+		"_publish_hash": "sha256:9b5fec19b415030b54d7461eee4b9a60bfda371f377ee53d1fe17111f9b4fe7a",
+		"_publish_commit": "",
+		"_npm_package_name": "joplin-plugin-kitchen-grams"
 	}
 }
