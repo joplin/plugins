@@ -13490,5 +13490,36 @@
 		"_publish_hash": "sha256:9b5fec19b415030b54d7461eee4b9a60bfda371f377ee53d1fe17111f9b4fe7a",
 		"_publish_commit": "",
 		"_npm_package_name": "joplin-plugin-kitchen-grams"
+	},
+	"com.deskworksai.NoteLinkDoctor": {
+		"manifest_version": 1,
+		"id": "com.deskworksai.NoteLinkDoctor",
+		"app_min_version": "2.10.0",
+		"version": "1.0.0",
+		"name": "Note Link Doctor",
+		"description": "Find broken internal note links (links to deleted notes, notebooks or attachments) and notes nothing links to. One click opens the note; one click removes a dead link but keeps its text.",
+		"author": "DeskWorks AI",
+		"homepage_url": "https://4eok.185.8.106.224.sslip.io/tools/recall-vault-joplin/?src=joplin-link-doctor",
+		"keywords": [
+			"broken links",
+			"dead links",
+			"internal links",
+			"note links",
+			"orphan notes",
+			"backlinks",
+			"cleanup",
+			"maintenance",
+			"link checker"
+		],
+		"categories": [
+			"productivity",
+			"personal knowledge management"
+		],
+		"platforms": [
+			"desktop"
+		],
+		"_publish_hash": "sha256:ea841451e5c9c68b500b56880313fc772ffc719480fed255a15d090cebaabc0e",
+		"_publish_commit": "",
+		"_npm_package_name": "joplin-plugin-note-link-doctor"
 	}
 }
