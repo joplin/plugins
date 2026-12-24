@@ -1,0 +1,30 @@
+{
+	"manifest_version": 1,
+	"id": "com.deskworksai.TagTidy",
+	"app_min_version": "2.10.0",
+	"version": "1.0.0",
+	"name": "Tag Tidy",
+	"description": "Find look-alike tags (work vs works, to-do vs todo, machine_learning vs machine learning) and merge them in one click, delete tags no note uses, and list notes with no tags. Every change asks first.",
+	"author": "DeskWorks AI",
+	"homepage_url": "https://4eok.185.8.106.224.sslip.io/tools/joplin-tag-tidy/?src=joplin-plugin",
+	"keywords": [
+		"tags",
+		"tag cleanup",
+		"merge tags",
+		"duplicate tags",
+		"unused tags",
+		"untagged notes",
+		"organize",
+		"maintenance"
+	],
+	"categories": [
+		"productivity",
+		"personal knowledge management"
+	],
+	"platforms": [
+		"desktop"
+	],
+	"_publish_hash": "sha256:9bb0feb518495c37f3ad55355ac2914d7f4e11503291cdd92f76c75f33a9fe58",
+	"_publish_commit": "",
+	"_npm_package_name": "joplin-plugin-tag-tidy"
+}
