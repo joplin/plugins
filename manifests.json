@@ -13548,5 +13548,31 @@
 		"_publish_hash": "sha256:48daf7ec7503952f231ebf825216bbe5d81a68af309eaea5ce5fcde8e1b3b823",
 		"_publish_commit": "main:7dba761c55bd46e70b4322cb508eb14a7eaed3c3",
 		"_npm_package_name": "joplin-plugin-lumiying"
+	},
+	"com.github.avivyaish.jlide": {
+		"manifest_version": 1,
+		"id": "com.github.avivyaish.jlide",
+		"app_min_version": "3.0",
+		"version": "1.0.4",
+		"name": "JLIDE",
+		"description": "Lite IDE functionality in Joplin.",
+		"author": "Aviv Yaish",
+		"homepage_url": "https://github.com/AvivYaish/JLIDE",
+		"repository_url": "https://github.com/AvivYaish/JLIDE",
+		"keywords": [
+			"outline",
+			"toc",
+			"sidebar",
+			"navigation",
+			"tabs",
+			"folding"
+		],
+		"platforms": [
+			"desktop",
+			"mobile"
+		],
+		"_publish_hash": "sha256:30e033bfe938aa8e6b1d7604a14d75cdd8271ab40e5f68a7e1098e166bb132db",
+		"_publish_commit": "main:7d729ac67fb2c9f1d225fa9dd2660fa5c0155fb3",
+		"_npm_package_name": "joplin-plugin-jlide"
 	}
 }
