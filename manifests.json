@@ -12609,9 +12609,9 @@
 		"manifest_version": 1,
 		"id": "real.ursus-tree.panel",
 		"app_min_version": "3.2",
-		"version": "1.3.0",
+		"version": "2.0.0",
 		"name": "Tree Panel",
-		"description": "Obsidian-like file explorer for Joplin: notebooks and notes in one collapsible tree that replaces both the sidebar and the note list, so your notes get more room. Browse and manage tags in Tags view, pin your Favorites and jump back to Recent notes.",
+		"description": "Obsidian-like file explorer: one tree replaces the sidebar and note list, giving your notes more room. Adds Favorites, an Archive, Recent notes and full tag management.",
 		"author": "Real.Ursus",
 		"homepage_url": "https://github.com/RealUrsus/TreePanel",
 		"repository_url": "https://github.com/RealUrsus/TreePanel",
@@ -12624,9 +12624,11 @@
 			"notes",
 			"explorer",
 			"file tree",
+			"tag tree",
 			"navigation",
 			"recent notes",
 			"favorites",
+			"archive",
 			"bookmarks",
 			"tags"
 		],
@@ -12657,12 +12659,16 @@
 				"label": "Favorites: your chosen notes and notebooks at the top of the tree, above Recent"
 			},
 			{
+				"src": "screenshots/Tree Panel - Archive.png",
+				"label": "Archive: finished notebooks out of the way and protected from accidental changes, with their full path; Recover brings them back"
+			},
+			{
 				"src": "screenshots/Tree Panel - Vanilla Option.png",
 				"label": "The same tree without notebook icons"
 			},
 			{
 				"src": "screenshots/Tree Panel - Notebook Actions.png",
-				"label": "Notebook actions: new note, new to-do, new sub-notebook, edit notebook, rename, move, export, delete"
+				"label": "Notebook actions: new note, new to-do, new sub-notebook, edit notebook, rename, move, export, add to Favorites, archive, delete"
 			},
 			{
 				"src": "screenshots/Tree Panel - Note Actions.png",
@@ -12694,8 +12700,8 @@
 		"platforms": [
 			"desktop"
 		],
-		"_publish_hash": "sha256:f1945144b0f13e157f118adb33f3ad2db66b5ee41d332c34a22b53eef2157c25",
-		"_publish_commit": "main:0fc4420774fd2ba5c61a8124d5986488bd6d471a",
+		"_publish_hash": "sha256:c45775116768b94248afb943f0a9f693e410c6e9ed81ea49cc6dcb9f4d96b8e8",
+		"_publish_commit": "main:0c5f8e251a61035c64a71e0159413d8627f67610",
 		"_npm_package_name": "joplin-plugin-tree-panel"
 	},
 	"ai.nodecode.joplin": {
