@@ -13610,5 +13610,35 @@
 		"_publish_hash": "sha256:9bb0feb518495c37f3ad55355ac2914d7f4e11503291cdd92f76c75f33a9fe58",
 		"_publish_commit": "",
 		"_npm_package_name": "joplin-plugin-tag-tidy"
+	},
+	"io.github.yinlichaoxi007.multi-note-copy": {
+		"manifest_version": 1,
+		"id": "io.github.yinlichaoxi007.multi-note-copy",
+		"app_min_version": "3.0.0",
+		"version": "0.1.0",
+		"name": "Multi Note Copy",
+		"description": "Copy the contents of multiple selected notes to the clipboard in the current note-list display order.",
+		"author": "yinlichaoxi007",
+		"repository_url": "https://github.com/yinlichaoxi007/joplin-plugin-multi-note-copy",
+		"homepage_url": "https://github.com/yinlichaoxi007/joplin-plugin-multi-note-copy#readme",
+		"icons": {
+			"16": "icons/icon-16.png",
+			"32": "icons/icon-32.png",
+			"48": "icons/icon-48.png",
+			"128": "icons/icon-128.png"
+		},
+		"keywords": [
+			"copy",
+			"multi-select",
+			"clipboard",
+			"notes"
+		],
+		"categories": [
+			"productivity"
+		],
+		"platforms": [
+			"desktop"
+		],
+		"_npm_package_name": "joplin-plugin-multi-note-copy"
 	}
 }
