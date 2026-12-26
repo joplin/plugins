@@ -105,7 +105,7 @@
 			"createdAt": "2022-03-31T21:04:58Z"
 		},
 		"1.3.0": {
-			"downloadCount": 24600,
+			"downloadCount": 24606,
 			"createdAt": "2024-03-02T22:08:01Z"
 		}
 	},
@@ -135,7 +135,7 @@
 			"createdAt": "2024-03-05T21:07:47Z"
 		},
 		"1.3.2": {
-			"downloadCount": 50524,
+			"downloadCount": 50529,
 			"createdAt": "2024-03-21T22:38:51Z"
 		}
 	},
@@ -145,7 +145,7 @@
 			"createdAt": "2021-06-01T08:30:41Z"
 		},
 		"1.1.0": {
-			"downloadCount": 30987,
+			"downloadCount": 30992,
 			"createdAt": "2021-06-01T08:37:32Z"
 		}
 	},
@@ -251,7 +251,7 @@
 			"createdAt": "2025-12-31T13:40:34Z"
 		},
 		"1.6.0": {
-			"downloadCount": 118,
+			"downloadCount": 119,
 			"createdAt": "2026-12-14T05:22:29Z"
 		}
 	},
@@ -277,7 +277,7 @@
 			"createdAt": "2024-01-11T19:37:36Z"
 		},
 		"1.2.3": {
-			"downloadCount": 4938,
+			"downloadCount": 4942,
 			"createdAt": "2025-12-13T13:52:54Z"
 		}
 	},
@@ -291,7 +291,7 @@
 			"createdAt": "2024-01-11T19:37:37Z"
 		},
 		"1.0.3": {
-			"downloadCount": 11495,
+			"downloadCount": 11496,
 			"createdAt": "2024-01-12T18:37:49Z"
 		}
 	},
@@ -329,7 +329,7 @@
 			"createdAt": "2025-04-27T19:45:13Z"
 		},
 		"1.2.3": {
-			"downloadCount": 3694,
+			"downloadCount": 3697,
 			"createdAt": "2025-12-13T13:52:55Z"
 		}
 	},
@@ -371,7 +371,7 @@
 			"createdAt": "2023-12-24T09:38:23Z"
 		},
 		"1.7.1": {
-			"downloadCount": 10683,
+			"downloadCount": 10685,
 			"createdAt": "2024-01-11T19:37:38Z"
 		}
 	},
@@ -461,7 +461,7 @@
 			"createdAt": "2021-08-31T17:02:32Z"
 		},
 		"3.0.3": {
-			"downloadCount": 16671,
+			"downloadCount": 16672,
 			"createdAt": "2021-08-31T18:02:36Z"
 		}
 	},
@@ -509,7 +509,7 @@
 	},
 	"joplin.plugin.anki-sync": {
 		"1.0.0": {
-			"downloadCount": 1449,
+			"downloadCount": 1450,
 			"createdAt": "2021-06-01T08:30:52Z"
 		}
 	},
@@ -523,7 +523,7 @@
 			"createdAt": "2021-08-12T20:32:24Z"
 		},
 		"1.3.2": {
-			"downloadCount": 22354,
+			"downloadCount": 22356,
 			"createdAt": "2023-11-19T22:08:18Z"
 		}
 	},
@@ -537,7 +537,7 @@
 			"createdAt": "2021-08-10T17:32:14Z"
 		},
 		"2.2.0": {
-			"downloadCount": 7413,
+			"downloadCount": 7414,
 			"createdAt": "2021-09-26T21:02:53Z"
 		}
 	},
@@ -547,7 +547,7 @@
 			"createdAt": "2021-06-01T08:30:56Z"
 		},
 		"1.1.0": {
-			"downloadCount": 5531,
+			"downloadCount": 5532,
 			"createdAt": "2021-08-10T17:02:42Z"
 		}
 	},
@@ -563,7 +563,7 @@
 			"createdAt": "2021-06-01T08:31:01Z"
 		},
 		"1.4.0": {
-			"downloadCount": 83986,
+			"downloadCount": 83998,
 			"createdAt": "2021-08-10T18:32:14Z"
 		}
 	},
@@ -581,7 +581,7 @@
 			"createdAt": "2022-03-31T10:06:15Z"
 		},
 		"1.0.6": {
-			"downloadCount": 4869,
+			"downloadCount": 4870,
 			"createdAt": "2022-11-15T21:41:39Z"
 		}
 	},
@@ -623,7 +623,7 @@
 	},
 	"org.joplinapp.plugins.ToggleSidebars": {
 		"1.0.3": {
-			"downloadCount": 17183,
+			"downloadCount": 17185,
 			"createdAt": "2021-06-01T08:31:07Z"
 		}
 	},
@@ -775,7 +775,7 @@
 			"createdAt": "2026-10-06T14:34:47Z"
 		},
 		"1.5.18": {
-			"downloadCount": 3423,
+			"downloadCount": 3433,
 			"createdAt": "2026-10-07T18:07:42Z"
 		}
 	},
@@ -831,7 +831,7 @@
 			"createdAt": "2026-01-01T07:29:58Z"
 		},
 		"1.0.2": {
-			"downloadCount": 2799,
+			"downloadCount": 2804,
 			"createdAt": "2026-09-15T01:22:15Z"
 		}
 	},
@@ -997,7 +997,7 @@
 			"createdAt": "2026-09-15T06:35:28Z"
 		},
 		"0.17.4": {
-			"downloadCount": 1224,
+			"downloadCount": 1243,
 			"createdAt": "2026-12-08T19:36:51Z"
 		}
 	},
@@ -1015,7 +1015,7 @@
 			"createdAt": "2021-06-24T13:31:23Z"
 		},
 		"1.1.0": {
-			"downloadCount": 12307,
+			"downloadCount": 12309,
 			"createdAt": "2021-11-16T11:34:09Z"
 		}
 	},
@@ -1085,7 +1085,7 @@
 			"createdAt": "2025-03-03T08:31:11Z"
 		},
 		"2.1.2": {
-			"downloadCount": 2552,
+			"downloadCount": 2553,
 			"createdAt": "2025-08-27T13:36:05Z"
 		}
 	},
@@ -1111,7 +1111,7 @@
 			"createdAt": "2021-08-18T23:02:58Z"
 		},
 		"1.2.3": {
-			"downloadCount": 21067,
+			"downloadCount": 21071,
 			"createdAt": "2021-09-08T16:02:42Z"
 		}
 	},
@@ -1287,7 +1287,7 @@
 			"createdAt": "2023-05-27T22:37:15Z"
 		},
 		"3.0.0": {
-			"downloadCount": 28221,
+			"downloadCount": 28231,
 			"createdAt": "2025-10-25T18:33:00Z"
 		}
 	},
@@ -1537,7 +1537,7 @@
 			"createdAt": "2026-10-31T15:15:08Z"
 		},
 		"1.5.27": {
-			"downloadCount": 1405,
+			"downloadCount": 1410,
 			"createdAt": "2026-10-31T19:37:11Z"
 		}
 	},
@@ -1563,7 +1563,7 @@
 			"createdAt": "2024-01-23T12:37:48Z"
 		},
 		"1.0.5": {
-			"downloadCount": 4669,
+			"downloadCount": 4670,
 			"createdAt": "2024-03-25T13:08:51Z"
 		}
 	},
@@ -1771,7 +1771,7 @@
 			"createdAt": "2021-10-12T02:03:22Z"
 		},
 		"1.1.0": {
-			"downloadCount": 566,
+			"downloadCount": 567,
 			"createdAt": "2021-11-02T12:34:10Z"
 		}
 	},
@@ -2349,7 +2349,7 @@
 			"createdAt": "2022-03-26T12:35:10Z"
 		},
 		"0.8.0": {
-			"downloadCount": 12936,
+			"downloadCount": 12937,
 			"createdAt": "2022-04-07T02:35:15Z"
 		}
 	},
@@ -2381,7 +2381,7 @@
 			"createdAt": "2022-04-30T11:05:28Z"
 		},
 		"1.3.0": {
-			"downloadCount": 2826,
+			"downloadCount": 2828,
 			"createdAt": "2025-08-02T05:57:51Z"
 		}
 	},
@@ -2405,7 +2405,7 @@
 			"createdAt": "2021-12-09T01:34:26Z"
 		},
 		"0.2.1": {
-			"downloadCount": 1211,
+			"downloadCount": 1212,
 			"createdAt": "2021-12-28T10:04:40Z"
 		}
 	},
@@ -2529,7 +2529,7 @@
 			"createdAt": "2022-01-07T22:34:57Z"
 		},
 		"1.1.0": {
-			"downloadCount": 13749,
+			"downloadCount": 13750,
 			"createdAt": "2022-01-14T17:35:05Z"
 		}
 	},
@@ -2809,7 +2809,7 @@
 			"createdAt": "2022-01-29T12:35:11Z"
 		},
 		"0.0.2": {
-			"downloadCount": 1324,
+			"downloadCount": 1325,
 			"createdAt": "2022-01-31T05:35:08Z"
 		}
 	},
@@ -2843,7 +2843,7 @@
 			"createdAt": "2023-02-05T03:37:14Z"
 		},
 		"1.5.1": {
-			"downloadCount": 3149,
+			"downloadCount": 3150,
 			"createdAt": "2025-04-04T15:50:27Z"
 		}
 	},
@@ -2865,7 +2865,7 @@
 	},
 	"io.github.daeraxa.match-highlight": {
 		"0.1.0": {
-			"downloadCount": 3470,
+			"downloadCount": 3471,
 			"createdAt": "2022-02-15T14:05:07Z"
 		}
 	},
@@ -2981,7 +2981,7 @@
 			"createdAt": "2023-12-11T21:07:49Z"
 		},
 		"1.2.5": {
-			"downloadCount": 15253,
+			"downloadCount": 15255,
 			"createdAt": "2023-12-11T22:07:39Z"
 		}
 	},
@@ -3111,7 +3111,7 @@
 			"createdAt": "2025-07-19T05:01:30Z"
 		},
 		"0.4.5": {
-			"downloadCount": 1002,
+			"downloadCount": 1003,
 			"createdAt": "2026-02-22T15:33:13Z"
 		}
 	},
@@ -3249,7 +3249,7 @@
 			"createdAt": "2026-09-14T22:50:10Z"
 		},
 		"2.2.1": {
-			"downloadCount": 3554,
+			"downloadCount": 3570,
 			"createdAt": "2026-10-15T21:09:44Z"
 		}
 	},
@@ -3327,7 +3327,7 @@
 			"createdAt": "2023-03-30T07:06:29Z"
 		},
 		"1.2.1": {
-			"downloadCount": 19289,
+			"downloadCount": 19290,
 			"createdAt": "2023-05-05T09:06:21Z"
 		}
 	},
@@ -3419,7 +3419,7 @@
 	},
 	"net.noeto.JoplinBibleNotes": {
 		"0.2.0": {
-			"downloadCount": 685,
+			"downloadCount": 686,
 			"createdAt": "2022-06-23T16:05:32Z"
 		}
 	},
@@ -3511,7 +3511,7 @@
 			"createdAt": "2026-05-29T08:50:26Z"
 		},
 		"2.7.0": {
-			"downloadCount": 3801,
+			"downloadCount": 3804,
 			"createdAt": "2026-05-29T12:23:48Z"
 		}
 	},
@@ -3891,7 +3891,7 @@
 			"createdAt": "2025-12-29T19:24:25Z"
 		},
 		"4.3.0": {
-			"downloadCount": 909,
+			"downloadCount": 911,
 			"createdAt": "2026-01-15T18:44:50Z"
 		}
 	},
@@ -4155,7 +4155,7 @@
 			"createdAt": "2022-10-12T17:06:40Z"
 		},
 		"1.1.1": {
-			"downloadCount": 2606,
+			"downloadCount": 2607,
 			"createdAt": "2023-04-30T09:39:14Z"
 		}
 	},
@@ -4443,7 +4443,7 @@
 			"createdAt": "2026-12-13T14:22:22Z"
 		},
 		"0.15.2": {
-			"downloadCount": 67,
+			"downloadCount": 73,
 			"createdAt": "2026-12-23T09:43:59Z"
 		}
 	},
@@ -4527,7 +4527,7 @@
 			"createdAt": "2025-04-24T13:38:04Z"
 		},
 		"2.1.0": {
-			"downloadCount": 5573,
+			"downloadCount": 5575,
 			"createdAt": "2025-11-13T14:49:45Z"
 		}
 	},
@@ -4555,7 +4555,7 @@
 			"createdAt": "2023-02-10T08:07:08Z"
 		},
 		"2.2.0": {
-			"downloadCount": 9101,
+			"downloadCount": 9103,
 			"createdAt": "2023-02-13T10:38:03Z"
 		}
 	},
@@ -4607,7 +4607,7 @@
 			"createdAt": "2024-08-17T17:09:24Z"
 		},
 		"0.2.1": {
-			"downloadCount": 3882,
+			"downloadCount": 3883,
 			"createdAt": "2025-03-14T21:24:47Z"
 		}
 	},
@@ -4703,7 +4703,7 @@
 			"createdAt": "2026-01-19T23:28:24Z"
 		},
 		"1.9.1": {
-			"downloadCount": 1631,
+			"downloadCount": 1634,
 			"createdAt": "2026-01-21T22:32:35Z"
 		}
 	},
@@ -4729,7 +4729,7 @@
 			"createdAt": "2024-08-16T03:39:10Z"
 		},
 		"1.3.0": {
-			"downloadCount": 283,
+			"downloadCount": 284,
 			"createdAt": "2025-12-11T09:03:15Z"
 		}
 	},
@@ -5081,7 +5081,7 @@
 			"createdAt": "2025-03-22T03:58:38Z"
 		},
 		"2.0.2": {
-			"downloadCount": 5012,
+			"downloadCount": 5013,
 			"createdAt": "2026-02-05T08:49:31Z"
 		}
 	},
@@ -5145,7 +5145,7 @@
 			"createdAt": "2023-11-11T22:39:52Z"
 		},
 		"1.0.1": {
-			"downloadCount": 1246,
+			"downloadCount": 1247,
 			"createdAt": "2023-11-11T23:38:35Z"
 		}
 	},
@@ -5299,7 +5299,7 @@
 			"createdAt": "2024-04-19T08:38:21Z"
 		},
 		"1.1.0": {
-			"downloadCount": 7814,
+			"downloadCount": 7817,
 			"createdAt": "2024-06-09T09:38:45Z"
 		}
 	},
@@ -5355,7 +5355,7 @@
 			"createdAt": "2024-04-29T05:38:49Z"
 		},
 		"0.1.0": {
-			"downloadCount": 3530,
+			"downloadCount": 3532,
 			"createdAt": "2025-02-11T12:32:18Z"
 		}
 	},
@@ -5777,7 +5777,7 @@
 			"createdAt": "2026-12-13T14:22:23Z"
 		},
 		"2.13.2": {
-			"downloadCount": 53,
+			"downloadCount": 58,
 			"createdAt": "2026-12-22T17:36:42Z"
 		}
 	},
@@ -5857,7 +5857,7 @@
 			"createdAt": "2024-10-23T11:42:24Z"
 		},
 		"0.3.0": {
-			"downloadCount": 8,
+			"downloadCount": 11,
 			"createdAt": "2026-12-22T10:02:44Z"
 		}
 	},
@@ -5883,7 +5883,7 @@
 	},
 	"com.zealmayfield.GoogleFontsPlugin": {
 		"1.0.0": {
-			"downloadCount": 3109,
+			"downloadCount": 3110,
 			"createdAt": "2024-03-24T19:39:14Z"
 		}
 	},
@@ -5949,7 +5949,7 @@
 			"createdAt": "2025-02-06T18:06:01Z"
 		},
 		"1.11.0": {
-			"downloadCount": 26820,
+			"downloadCount": 26829,
 			"createdAt": "2025-04-18T05:26:19Z"
 		}
 	},
@@ -5979,7 +5979,7 @@
 			"createdAt": "2024-06-06T17:38:25Z"
 		},
 		"0.3.0": {
-			"downloadCount": 2551,
+			"downloadCount": 2552,
 			"createdAt": "2024-11-06T00:39:56Z"
 		}
 	},
@@ -6097,7 +6097,7 @@
 			"createdAt": "2025-01-21T18:35:01Z"
 		},
 		"0.3.1": {
-			"downloadCount": 7545,
+			"downloadCount": 7546,
 			"createdAt": "2025-11-10T16:59:21Z"
 		}
 	},
@@ -6215,7 +6215,7 @@
 			"createdAt": "2024-08-28T16:09:19Z"
 		},
 		"0.4.0": {
-			"downloadCount": 13922,
+			"downloadCount": 13926,
 			"createdAt": "2024-09-20T21:09:25Z"
 		}
 	},
@@ -6353,7 +6353,7 @@
 			"createdAt": "2026-04-06T14:54:58Z"
 		},
 		"1.4.0": {
-			"downloadCount": 191,
+			"downloadCount": 192,
 			"createdAt": "2026-09-14T06:56:17Z"
 		}
 	},
@@ -6459,7 +6459,7 @@
 			"createdAt": "2025-11-14T15:27:13Z"
 		},
 		"1.1.4": {
-			"downloadCount": 1117,
+			"downloadCount": 1126,
 			"createdAt": "2026-12-06T00:57:57Z"
 		}
 	},
@@ -6567,7 +6567,7 @@
 			"createdAt": "2025-05-04T08:29:32Z"
 		},
 		"1.2.1": {
-			"downloadCount": 1541,
+			"downloadCount": 1542,
 			"createdAt": "2026-02-27T23:31:56Z"
 		}
 	},
@@ -6663,7 +6663,7 @@
 			"createdAt": "2026-02-06T05:44:10Z"
 		},
 		"1.1.0": {
-			"downloadCount": 7833,
+			"downloadCount": 7836,
 			"createdAt": "2026-03-10T05:39:49Z"
 		}
 	},
@@ -6717,7 +6717,7 @@
 			"createdAt": "2025-10-15T10:28:40Z"
 		},
 		"1.3.1": {
-			"downloadCount": 2472,
+			"downloadCount": 2473,
 			"createdAt": "2025-10-18T09:26:24Z"
 		}
 	},
@@ -6761,7 +6761,7 @@
 			"createdAt": "2025-04-26T08:30:02Z"
 		},
 		"1.2.7": {
-			"downloadCount": 2188,
+			"downloadCount": 2189,
 			"createdAt": "2025-05-01T13:34:34Z"
 		}
 	},
@@ -6931,7 +6931,7 @@
 			"createdAt": "2025-03-04T12:40:56Z"
 		},
 		"1.0.2": {
-			"downloadCount": 2465,
+			"downloadCount": 2466,
 			"createdAt": "2025-03-05T06:32:41Z"
 		}
 	},
@@ -6945,7 +6945,7 @@
 			"createdAt": "2025-06-05T16:32:04Z"
 		},
 		"1.1.0": {
-			"downloadCount": 2095,
+			"downloadCount": 2098,
 			"createdAt": "2025-09-22T18:56:01Z"
 		}
 	},
@@ -6983,7 +6983,7 @@
 			"createdAt": "2026-02-15T18:45:07Z"
 		},
 		"1.4.0": {
-			"downloadCount": 535,
+			"downloadCount": 536,
 			"createdAt": "2026-06-07T22:46:50Z"
 		}
 	},
@@ -7125,7 +7125,7 @@
 			"createdAt": "2026-01-03T05:00:41Z"
 		},
 		"1.4.3": {
-			"downloadCount": 172,
+			"downloadCount": 173,
 			"createdAt": "2026-11-05T17:27:28Z"
 		}
 	},
@@ -7175,7 +7175,7 @@
 			"createdAt": "2026-01-02T21:24:18Z"
 		},
 		"1.9.4": {
-			"downloadCount": 2559,
+			"downloadCount": 2562,
 			"createdAt": "2026-05-26T14:03:57Z"
 		}
 	},
@@ -7203,7 +7203,7 @@
 			"createdAt": "2025-11-16T05:26:57Z"
 		},
 		"1.2.0": {
-			"downloadCount": 56,
+			"downloadCount": 57,
 			"createdAt": "2026-12-16T08:02:39Z"
 		}
 	},
@@ -8009,7 +8009,7 @@
 			"createdAt": "2026-03-11T17:36:44Z"
 		},
 		"3.1.1": {
-			"downloadCount": 459,
+			"downloadCount": 463,
 			"createdAt": "2026-12-01T00:26:42Z"
 		}
 	},
@@ -8105,7 +8105,7 @@
 			"createdAt": "2026-07-29T22:10:32Z"
 		},
 		"2.1.2": {
-			"downloadCount": 935,
+			"downloadCount": 938,
 			"createdAt": "2026-07-31T19:03:24Z"
 		}
 	},
@@ -8457,7 +8457,7 @@
 			"createdAt": "2026-11-08T22:51:37Z"
 		},
 		"1.10.1": {
-			"downloadCount": 47,
+			"downloadCount": 48,
 			"createdAt": "2026-12-12T08:45:15Z"
 		}
 	},
@@ -8471,7 +8471,7 @@
 			"createdAt": "2025-12-04T23:27:24Z"
 		},
 		"2.0.5": {
-			"downloadCount": 1154,
+			"downloadCount": 1155,
 			"createdAt": "2026-02-22T07:43:50Z"
 		}
 	},
@@ -8565,7 +8565,7 @@
 			"createdAt": "2026-11-30T01:59:42Z"
 		},
 		"1.7.5": {
-			"downloadCount": 154,
+			"downloadCount": 156,
 			"createdAt": "2026-12-06T00:57:53Z"
 		}
 	},
@@ -8891,7 +8891,7 @@
 			"createdAt": "2026-11-06T18:25:47Z"
 		},
 		"1.14.3": {
-			"downloadCount": 438,
+			"downloadCount": 439,
 			"createdAt": "2026-11-27T04:55:36Z"
 		}
 	},
@@ -8927,7 +8927,7 @@
 			"createdAt": "2026-06-21T08:55:36Z"
 		},
 		"1.5.1": {
-			"downloadCount": 1028,
+			"downloadCount": 1029,
 			"createdAt": "2026-09-03T09:38:08Z"
 		}
 	},
@@ -8975,7 +8975,7 @@
 			"createdAt": "2026-09-11T16:02:05Z"
 		},
 		"1.1.3": {
-			"downloadCount": 239,
+			"downloadCount": 241,
 			"createdAt": "2026-09-13T23:30:43Z"
 		}
 	},
@@ -9097,7 +9097,7 @@
 			"createdAt": "2026-11-29T03:01:31Z"
 		},
 		"1.8.1": {
-			"downloadCount": 265,
+			"downloadCount": 270,
 			"createdAt": "2026-11-30T01:59:43Z"
 		}
 	},
@@ -9119,7 +9119,7 @@
 			"createdAt": "2026-02-26T16:38:40Z"
 		},
 		"1.2.0": {
-			"downloadCount": 1134,
+			"downloadCount": 1135,
 			"createdAt": "2026-03-13T19:05:23Z"
 		}
 	},
@@ -9201,7 +9201,7 @@
 			"createdAt": "2026-09-11T01:31:53Z"
 		},
 		"1.8.3": {
-			"downloadCount": 215,
+			"downloadCount": 216,
 			"createdAt": "2026-12-03T16:59:46Z"
 		}
 	},
@@ -9231,7 +9231,7 @@
 			"createdAt": "2026-02-08T10:35:03Z"
 		},
 		"1.0.5": {
-			"downloadCount": 1992,
+			"downloadCount": 1994,
 			"createdAt": "2026-02-08T17:42:47Z"
 		}
 	},
@@ -9255,7 +9255,7 @@
 			"createdAt": "2026-03-03T15:54:53Z"
 		},
 		"0.1.0": {
-			"downloadCount": 197,
+			"downloadCount": 198,
 			"createdAt": "2026-03-29T13:04:20Z"
 		}
 	},
@@ -9297,7 +9297,7 @@
 	},
 	"io.github.developerzohaib786.wordcount": {
 		"1.0.0": {
-			"downloadCount": 605,
+			"downloadCount": 606,
 			"createdAt": "2026-03-01T11:52:06Z"
 		}
 	},
@@ -9337,7 +9337,7 @@
 	},
 	"com.ckant.joplin-plugin-better-tables": {
 		"1.0.0": {
-			"downloadCount": 6227,
+			"downloadCount": 6230,
 			"createdAt": "2026-03-09T04:38:20Z"
 		}
 	},
@@ -9565,7 +9565,7 @@
 			"createdAt": "2026-12-08T07:09:54Z"
 		},
 		"1.16.0": {
-			"downloadCount": 150,
+			"downloadCount": 151,
 			"createdAt": "2026-12-12T08:45:17Z"
 		}
 	},
@@ -9779,7 +9779,7 @@
 			"createdAt": "2026-12-13T01:07:30Z"
 		},
 		"1.3.1": {
-			"downloadCount": 2,
+			"downloadCount": 6,
 			"createdAt": "2026-12-25T17:16:52Z"
 		}
 	},
@@ -9911,7 +9911,7 @@
 			"createdAt": "2026-06-24T15:28:21Z"
 		},
 		"2.6.0": {
-			"downloadCount": 1927,
+			"downloadCount": 1928,
 			"createdAt": "2026-06-27T20:02:43Z"
 		}
 	},
@@ -10061,13 +10061,13 @@
 			"createdAt": "2026-12-18T08:04:34Z"
 		},
 		"1.4.4": {
-			"downloadCount": 6,
+			"downloadCount": 7,
 			"createdAt": "2026-12-20T11:50:29Z"
 		}
 	},
 	"com.github.eugenelesnov.CanvasNotes": {
 		"0.8.0": {
-			"downloadCount": 491,
+			"downloadCount": 492,
 			"createdAt": "2026-05-14T23:05:04Z"
 		}
 	},
@@ -10117,7 +10117,7 @@
 			"createdAt": "2026-08-18T12:51:52Z"
 		},
 		"1.0.10": {
-			"downloadCount": 225,
+			"downloadCount": 226,
 			"createdAt": "2026-08-31T15:30:51Z"
 		}
 	},
@@ -10251,7 +10251,7 @@
 	},
 	"io.github.lansidev.shopping-list": {
 		"1.0.5": {
-			"downloadCount": 626,
+			"downloadCount": 627,
 			"createdAt": "2026-06-17T16:52:33Z"
 		}
 	},
@@ -10281,7 +10281,7 @@
 			"createdAt": "2026-06-24T15:28:21Z"
 		},
 		"1.6.0": {
-			"downloadCount": 1580,
+			"downloadCount": 1581,
 			"createdAt": "2026-06-25T16:33:22Z"
 		}
 	},
@@ -10395,7 +10395,7 @@
 			"createdAt": "2026-07-05T07:04:00Z"
 		},
 		"1.1.0": {
-			"downloadCount": 424,
+			"downloadCount": 425,
 			"createdAt": "2026-07-08T16:24:19Z"
 		}
 	},
@@ -10445,7 +10445,7 @@
 			"createdAt": "2026-09-16T01:18:37Z"
 		},
 		"1.5.0": {
-			"downloadCount": 788,
+			"downloadCount": 789,
 			"createdAt": "2026-09-24T08:50:21Z"
 		}
 	},
@@ -10459,7 +10459,7 @@
 			"createdAt": "2026-08-11T13:09:13Z"
 		},
 		"1.1.0": {
-			"downloadCount": 387,
+			"downloadCount": 389,
 			"createdAt": "2026-08-12T11:31:10Z"
 		}
 	},
@@ -10481,7 +10481,7 @@
 			"createdAt": "2026-09-28T17:06:25Z"
 		},
 		"1.4.4": {
-			"downloadCount": 342,
+			"downloadCount": 344,
 			"createdAt": "2026-10-07T22:56:41Z"
 		}
 	},
@@ -10665,7 +10665,7 @@
 			"createdAt": "2026-08-14T06:05:39Z"
 		},
 		"0.9.1": {
-			"downloadCount": 283,
+			"downloadCount": 284,
 			"createdAt": "2026-11-08T14:00:36Z"
 		}
 	},
@@ -10695,7 +10695,7 @@
 			"createdAt": "2026-07-30T06:36:41Z"
 		},
 		"4.1.0": {
-			"downloadCount": 1897,
+			"downloadCount": 1903,
 			"createdAt": "2026-07-31T19:03:24Z"
 		}
 	},
@@ -10723,7 +10723,7 @@
 			"createdAt": "2026-07-31T01:14:52Z"
 		},
 		"1.2.0": {
-			"downloadCount": 33,
+			"downloadCount": 34,
 			"createdAt": "2026-08-28T17:48:07Z"
 		}
 	},
@@ -10753,13 +10753,13 @@
 			"createdAt": "2026-08-13T09:00:44Z"
 		},
 		"1.4.0": {
-			"downloadCount": 254,
+			"downloadCount": 256,
 			"createdAt": "2026-08-15T16:33:14Z"
 		}
 	},
 	"io.github.pb-strawberries.habit-tracker-plus": {
 		"1.2.2": {
-			"downloadCount": 361,
+			"downloadCount": 362,
 			"createdAt": "2026-08-11T03:52:52Z"
 		}
 	},
@@ -10889,7 +10889,7 @@
 			"createdAt": "2026-12-01T00:26:46Z"
 		},
 		"2.12.1": {
-			"downloadCount": 120,
+			"downloadCount": 123,
 			"createdAt": "2026-12-12T08:45:21Z"
 		}
 	},
@@ -10979,7 +10979,7 @@
 			"createdAt": "2026-10-20T22:19:54Z"
 		},
 		"1.1.0": {
-			"downloadCount": 552,
+			"downloadCount": 555,
 			"createdAt": "2026-10-24T22:48:54Z"
 		}
 	},
@@ -11061,7 +11061,7 @@
 			"createdAt": "2026-08-29T14:08:01Z"
 		},
 		"1.5.1": {
-			"downloadCount": 790,
+			"downloadCount": 793,
 			"createdAt": "2026-08-29T17:43:20Z"
 		}
 	},
@@ -11119,7 +11119,7 @@
 			"createdAt": "2026-11-13T21:09:46Z"
 		},
 		"1.2.1": {
-			"downloadCount": 165,
+			"downloadCount": 166,
 			"createdAt": "2026-11-18T12:17:29Z"
 		}
 	},
@@ -11143,7 +11143,7 @@
 			"createdAt": "2026-08-30T13:18:47Z"
 		},
 		"0.2.0": {
-			"downloadCount": 374,
+			"downloadCount": 375,
 			"createdAt": "2026-08-31T07:38:47Z"
 		}
 	},
@@ -11181,7 +11181,7 @@
 	},
 	"com.aronwu.search-match-count": {
 		"1.0.0": {
-			"downloadCount": 41,
+			"downloadCount": 42,
 			"createdAt": "2026-09-01T22:04:56Z"
 		}
 	},
@@ -11221,7 +11221,7 @@
 			"createdAt": "2026-09-21T18:27:19Z"
 		},
 		"1.2.3": {
-			"downloadCount": 158,
+			"downloadCount": 160,
 			"createdAt": "2026-09-22T12:31:25Z"
 		}
 	},
@@ -11245,7 +11245,7 @@
 			"createdAt": "2026-09-13T15:09:49Z"
 		},
 		"3.0.4": {
-			"downloadCount": 78,
+			"downloadCount": 81,
 			"createdAt": "2026-12-16T08:02:41Z"
 		}
 	},
@@ -11327,7 +11327,7 @@
 	},
 	"com.jk.applenoteslist": {
 		"1.0.0": {
-			"downloadCount": 679,
+			"downloadCount": 681,
 			"createdAt": "2026-09-23T21:19:07Z"
 		}
 	},
@@ -11363,7 +11363,7 @@
 	},
 	"com.fsrs.review-calendar": {
 		"2.2.0": {
-			"downloadCount": 70,
+			"downloadCount": 71,
 			"createdAt": "2026-09-27T23:26:51Z"
 		}
 	},
@@ -11381,7 +11381,7 @@
 			"createdAt": "2026-10-31T02:13:35Z"
 		},
 		"1.2.1": {
-			"downloadCount": 170,
+			"downloadCount": 171,
 			"createdAt": "2026-11-03T11:48:12Z"
 		}
 	},
@@ -11411,7 +11411,7 @@
 			"createdAt": "2026-10-09T16:39:02Z"
 		},
 		"1.1.0": {
-			"downloadCount": 276,
+			"downloadCount": 279,
 			"createdAt": "2026-11-27T04:55:38Z"
 		}
 	},
@@ -11469,7 +11469,7 @@
 			"createdAt": "2026-11-03T11:48:10Z"
 		},
 		"1.6.0": {
-			"downloadCount": 695,
+			"downloadCount": 698,
 			"createdAt": "2026-11-21T20:48:27Z"
 		}
 	},
@@ -11485,7 +11485,7 @@
 			"createdAt": "2026-10-07T11:25:38Z"
 		},
 		"1.0.1": {
-			"downloadCount": 331,
+			"downloadCount": 332,
 			"createdAt": "2026-10-14T20:12:33Z"
 		}
 	},
@@ -11501,7 +11501,7 @@
 			"createdAt": "2026-10-08T10:10:59Z"
 		},
 		"1.1.0": {
-			"downloadCount": 183,
+			"downloadCount": 184,
 			"createdAt": "2026-11-05T17:27:31Z"
 		}
 	},
@@ -11655,7 +11655,7 @@
 			"createdAt": "2026-10-13T09:06:32Z"
 		},
 		"2.1.0": {
-			"downloadCount": 28,
+			"downloadCount": 29,
 			"createdAt": "2026-12-15T17:08:41Z"
 		}
 	},
@@ -11703,7 +11703,7 @@
 			"createdAt": "2026-11-11T15:08:28Z"
 		},
 		"0.6.0": {
-			"downloadCount": 141,
+			"downloadCount": 142,
 			"createdAt": "2026-11-11T21:56:58Z"
 		}
 	},
@@ -11981,7 +11981,7 @@
 			"createdAt": "2026-12-22T10:02:47Z"
 		},
 		"1.9.22": {
-			"downloadCount": 21,
+			"downloadCount": 27,
 			"createdAt": "2026-12-24T22:18:45Z"
 		}
 	},
@@ -11993,7 +11993,7 @@
 	},
 	"io.github.rezarys.joplintagtree": {
 		"1.0.0": {
-			"downloadCount": 84,
+			"downloadCount": 85,
 			"createdAt": "2026-11-01T09:54:06Z"
 		}
 	},
@@ -12027,7 +12027,7 @@
 			"createdAt": "2026-11-02T13:19:17Z"
 		},
 		"1.0.1": {
-			"downloadCount": 153,
+			"downloadCount": 155,
 			"createdAt": "2026-11-12T10:52:05Z"
 		}
 	},
@@ -12093,7 +12093,7 @@
 			"createdAt": "2026-11-06T23:35:13Z"
 		},
 		"1.8.4": {
-			"downloadCount": 108,
+			"downloadCount": 109,
 			"createdAt": "2026-11-14T14:56:52Z"
 		}
 	},
@@ -12151,13 +12151,13 @@
 			"createdAt": "2026-11-13T21:09:45Z"
 		},
 		"1.0.8": {
-			"downloadCount": 28,
+			"downloadCount": 29,
 			"createdAt": "2026-11-16T21:01:24Z"
 		}
 	},
 	"com.arturkowynia.joplin-ai-assistant": {
 		"1.0.0": {
-			"downloadCount": 48,
+			"downloadCount": 49,
 			"createdAt": "2026-11-14T19:55:19Z"
 		}
 	},
@@ -12215,7 +12215,7 @@
 			"createdAt": "2026-12-05T18:47:48Z"
 		},
 		"0.7.0": {
-			"downloadCount": 100,
+			"downloadCount": 103,
 			"createdAt": "2026-12-13T01:07:29Z"
 		}
 	},
@@ -12353,7 +12353,7 @@
 			"createdAt": "2026-12-08T07:09:55Z"
 		},
 		"0.24.0": {
-			"downloadCount": 9,
+			"downloadCount": 10,
 			"createdAt": "2026-12-11T01:20:40Z"
 		}
 	},
@@ -12365,7 +12365,7 @@
 	},
 	"io.github.marcsant71.secure.notes.enhanced": {
 		"3.0.0": {
-			"downloadCount": 238,
+			"downloadCount": 240,
 			"createdAt": "2026-11-23T22:59:44Z"
 		}
 	},
@@ -12447,7 +12447,7 @@
 	},
 	"com.mariusmos.joplin-organisation-tools": {
 		"3.5.0": {
-			"downloadCount": 61,
+			"downloadCount": 62,
 			"createdAt": "2026-11-30T01:59:44Z"
 		}
 	},
@@ -12569,6 +12569,10 @@
 		"2.0.0": {
 			"downloadCount": 12,
 			"createdAt": "2026-12-25T02:56:06Z"
+		},
+		"2.0.1": {
+			"downloadCount": 3,
+			"createdAt": "2026-12-25T22:13:54Z"
 		}
 	},
 	"io.github.ivanagyro.joplin-plugin-pangu": {
@@ -12703,7 +12707,7 @@
 	},
 	"ru.drakonlab.dataview": {
 		"0.5.0": {
-			"downloadCount": 10,
+			"downloadCount": 11,
 			"createdAt": "2026-12-19T07:54:11Z"
 		}
 	},
