@@ -5,17 +5,21 @@
 	"platforms": [
 		"desktop"
 	],
-	"version": "1.0.2",
+	"version": "1.1.0",
 	"name": "GenMagic",
-	"description": "Generate an image from a prompt or read a note aloud, saved as an attachment in the note. 60+ AI image models with each price shown first, and natural voices. Pay per use with a GenMagic account.",
+	"description": "Generate AI images, short videos (Veo 3.1, Seedance 2.6, Wan 3.0, Muse Video 2), music (Lyria 4), voiceovers, and multi-item batches in your notes from 470+ models on one GenMagic balance.",
 	"author": "GenMagic",
 	"homepage_url": "https://genmagic.co/?utm_source=joplin&utm_medium=plugin",
 	"repository_url": "https://codeberg.org/genmagic/genmagic-joplin",
 	"keywords": [
 		"ai",
 		"image generation",
+		"video generation",
+		"music generation",
+		"batch",
 		"text to speech",
 		"images",
+		"video",
 		"audio"
 	],
 	"categories": [
@@ -28,7 +32,7 @@
 		"128": "icons/icon128.png"
 	},
 	"promo_tile": {},
-	"_publish_hash": "sha256:f8f1bed73acef4ad165d2d4a9921b894b4ae50668f2406efac113829abb88eaf",
-	"_publish_commit": "main:5c79fe20ed1519246c8865174668009ca1f41558",
+	"_publish_hash": "sha256:cda1199412ac727c45503da5e7b9961bb6a535cfe1de5e32025eae38fadf079b",
+	"_publish_commit": "main:8359a7a0cb8463d7c387de6e4156c7a1f22ea0df",
 	"_npm_package_name": "joplin-plugin-genmagic"
 }
