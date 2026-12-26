@@ -2,7 +2,7 @@
 	"manifest_version": 1,
 	"id": "io.supabird.joplin",
 	"app_min_version": "3.7",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"name": "SupaBird",
 	"description": "Send the current note or selected text to SupaBird as a draft, to your next free slot or for a chosen time.",
 	"author": "SupaBird",
@@ -31,7 +31,25 @@
 	"platforms": [
 		"desktop"
 	],
-	"_publish_hash": "sha256:ef5aed735f10c4bc634a8824dc8f2d2c2308be5870bb0b2b36f2783a1969f209",
-	"_publish_commit": "main:485bd5379f14d0b387614e94f263a18a3e28071c",
+	"screenshots": [
+		{
+			"src": "screenshots/screenshot-1-compose-1280x800.png",
+			"label": "A note opened as a SupaBird post"
+		},
+		{
+			"src": "screenshots/screenshot-2-draft-1280x800.png",
+			"label": "The post saved as a draft"
+		},
+		{
+			"src": "screenshots/screenshot-3-schedule-1280x800.png",
+			"label": "Scheduling the post for a day and time"
+		}
+	],
+	"promo_tile": {
+		"src": "screenshots/promo-tile-440x280.png",
+		"label": "SupaBird: turn notes into posts"
+	},
+	"_publish_hash": "sha256:d383f3f2b3331712c990988b7c24173c1eab5db6c44efd88889c991c151d06a3",
+	"_publish_commit": "main:7899c52b73ff2c9b407dc8c84fd048a1ac96c7f4",
 	"_npm_package_name": "joplin-plugin-supabird"
 }
