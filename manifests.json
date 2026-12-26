@@ -13662,5 +13662,52 @@
 			"desktop"
 		],
 		"_npm_package_name": "joplin-plugin-multi-note-copy"
+	},
+	"com.arabybot.joplin.arabic-search": {
+		"manifest_version": 1,
+		"id": "com.arabybot.joplin.arabic-search",
+		"app_min_version": "3.0",
+		"version": "1.0.0",
+		"name": "Arabic Search",
+		"description": "Finds notes in Arabic however the word was typed: any spelling of hamza, teh marbuta and alef maksura, with or without vowel signs, in Franco (kahraba), or on the wrong keyboard language.",
+		"author": "ArabyBot",
+		"homepage_url": "https://arabybot.com/tools/joplin-arabic-search?lang=en",
+		"repository_url": "https://github.com/arabybot/joplin-plugin-arabic-search",
+		"keywords": [
+			"arabic",
+			"search",
+			"franco",
+			"arabizi",
+			"rtl"
+		],
+		"categories": [
+			"search"
+		],
+		"platforms": [
+			"desktop"
+		],
+		"screenshots": [
+			{
+				"src": "images/franco.png",
+				"label": "\"kahraba\" finds the electricity bill, whose title is in Arabic"
+			},
+			{
+				"src": "images/arabic.png",
+				"label": "The panel in an Arabic Joplin"
+			}
+		],
+		"icons": {
+			"16": "images/icon-16.png",
+			"32": "images/icon-32.png",
+			"48": "images/icon-48.png",
+			"128": "images/icon-128.png"
+		},
+		"promo_tile": {
+			"src": "images/promo_tile.png",
+			"label": "Arabic Search"
+		},
+		"_publish_hash": "sha256:547cead5dfa2cf07422d3eef2c5234a5cbe094e0ffdbd1c0d6e33a64a134c3b1",
+		"_publish_commit": "main:2b3a39cb5ef62eb09e151916ccd894f3b44438bb",
+		"_npm_package_name": "joplin-plugin-arabic-search"
 	}
 }
