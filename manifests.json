@@ -13709,5 +13709,58 @@
 		"_publish_hash": "sha256:547cead5dfa2cf07422d3eef2c5234a5cbe094e0ffdbd1c0d6e33a64a134c3b1",
 		"_publish_commit": "main:2b3a39cb5ef62eb09e151916ccd894f3b44438bb",
 		"_npm_package_name": "joplin-plugin-arabic-search"
+	},
+	"com.arabyhost.joplin.domain-expiry": {
+		"manifest_version": 1,
+		"id": "com.arabyhost.joplin.domain-expiry",
+		"app_min_version": "3.0",
+		"version": "1.0.0",
+		"name": "Domain Expiry",
+		"description": "Keeps a to-do for each of your domains, due some days before the domain expires. The date comes from the domain's own registry, and moves by itself when you renew.",
+		"author": "ArabyHost",
+		"homepage_url": "https://arabyhost.com/en/guides/domain-expiry-monitoring/",
+		"repository_url": "https://github.com/arabyhost/joplin-plugin-domain-expiry",
+		"keywords": [
+			"domain",
+			"expiry",
+			"renewal",
+			"reminder",
+			"rdap",
+			"whois"
+		],
+		"categories": [
+			"productivity",
+			"integrations"
+		],
+		"platforms": [
+			"desktop"
+		],
+		"screenshots": [
+			{
+				"src": "images/result.png",
+				"label": "The day each domain expires, and the days left"
+			},
+			{
+				"src": "images/note.png",
+				"label": "A to-do with the facts from the registry"
+			},
+			{
+				"src": "images/add.png",
+				"label": "Paste your domains, one on each line"
+			}
+		],
+		"icons": {
+			"16": "images/icon-16.png",
+			"32": "images/icon-32.png",
+			"48": "images/icon-48.png",
+			"128": "images/icon-128.png"
+		},
+		"promo_tile": {
+			"src": "images/promo_tile.png",
+			"label": "Domain Expiry"
+		},
+		"_publish_hash": "sha256:03fe32d60b51df5e290b1c8f32b05985c28c09fad32fcd65fecbd831699c7538",
+		"_publish_commit": "main:d31645437ebb99742dfe1f4053dc6392bcb3dc3d",
+		"_npm_package_name": "joplin-plugin-domain-expiry"
 	}
 }
