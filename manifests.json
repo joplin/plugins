@@ -4049,8 +4049,8 @@
 			"48": "packages/joplin-publisher/images/icon-48.png",
 			"128": "packages/joplin-publisher/images/icon-128.png"
 		},
-		"root": "/Users/rxliuli/code/web/joplin-utils/packages/joplin-publisher",
-		"version": "1.4.0",
+		"root": "/home/runner/work/joplin-utils/joplin-utils/packages/joplin-publisher",
+		"version": "1.5.0",
 		"_npm_package_name": "joplin-plugin-joplin-publisher"
 	},
 	"com.leenzhu.revnav": {
