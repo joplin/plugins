@@ -13825,5 +13825,30 @@
 		"_publish_hash": "sha256:263d6c02f6aa8827f0fc69b488e5587d9f1d1b188f774fa0f06c2143ccd475cf",
 		"_publish_commit": "",
 		"_npm_package_name": "joplin-plugin-interactive-pages"
+	},
+	"com.madashti23.feedback-form": {
+		"manifest_version": 1,
+		"id": "com.madashti23.feedback-form",
+		"app_min_version": "3.0",
+		"version": "1.0.0",
+		"name": "Feedback Form",
+		"description": "Open a configured feedback form URL in the external browser.",
+		"author": "Mohammed Ali Dashti",
+		"homepage_url": "https://rewuu.com",
+		"repository_url": "https://github.com/madashti23/joplin-plugin-feedback-form",
+		"keywords": [
+			"joplin-plugin",
+			"feedback",
+			"form"
+		],
+		"categories": [
+			"productivity"
+		],
+		"screenshots": [],
+		"icons": {},
+		"promo_tile": {},
+		"_publish_hash": "sha256:01f7b2bed068d71aafda0b2afb7fcca62a0f3087c7daad26385ebfdd04b9cb1d",
+		"_publish_commit": "main:dc72a6780f17ab830c6fd6cb593a7bec520a40ec",
+		"_npm_package_name": "@madashti23/joplin-plugin-feedback-form"
 	}
 }
