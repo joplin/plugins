@@ -13956,5 +13956,32 @@
 		"_publish_hash": "sha256:281e0742402d9ac0180a162bef49069421f996766c0776d9170a9277c043da42",
 		"_publish_commit": "main:562b8c0d0173b83b6b77d607a2409e7d91e79271",
 		"_npm_package_name": "joplin-plugin-3d-codeblocks"
+	},
+	"io.github.baigashad-in.paste-markdown-formatted": {
+		"manifest_version": 1,
+		"id": "io.github.baigashad-in.paste-markdown-formatted",
+		"app_min_version": "3.7",
+		"version": "1.0.0",
+		"name": "Paste Markdown Formatted",
+		"description": "Ctrl+V turns Markdown and callouts into formatted text in the Rich Text Editor.",
+		"author": "baigashad-in",
+		"repository_url": "https://github.com/baigashad-in/joplin-plugin-paste-markdown-formatted",
+		"homepage_url": "https://github.com/baigashad-in/joplin-plugin-paste-markdown-formatted",
+		"keywords": [
+			"paste",
+			"markdown",
+			"rich text",
+			"callout"
+		],
+		"categories": [
+			"editor",
+			"productivity"
+		],
+		"platforms": [
+			"desktop"
+		],
+		"_publish_hash": "sha256:6de23ef1759b32237e4e88d15acb1b4359dd4395e484bac28c324997d83b3aa9",
+		"_publish_commit": "main:42a1a09d32b6a8c7ad3918e83cf26281eb88cab0",
+		"_npm_package_name": "joplin-plugin-paste-markdown-formatted"
 	}
 }
