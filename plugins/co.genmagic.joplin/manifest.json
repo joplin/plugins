@@ -5,7 +5,7 @@
 	"platforms": [
 		"desktop"
 	],
-	"version": "1.1.0",
+	"version": "1.1.1",
 	"name": "GenMagic",
 	"description": "Generate AI images, short videos (Veo 3.1, Seedance 2.6, Wan 3.0, Muse Video 2), music (Lyria 4), voiceovers, and multi-item batches in your notes from 470+ models on one GenMagic balance.",
 	"author": "GenMagic",
@@ -32,7 +32,7 @@
 		"128": "icons/icon128.png"
 	},
 	"promo_tile": {},
-	"_publish_hash": "sha256:cda1199412ac727c45503da5e7b9961bb6a535cfe1de5e32025eae38fadf079b",
-	"_publish_commit": "main:8359a7a0cb8463d7c387de6e4156c7a1f22ea0df",
+	"_publish_hash": "sha256:a21d746e9974d0380621b31585a386043d415e8f2c81bd6eed4cf314b8432b58",
+	"_publish_commit": "main:4b80f22990fcd0f1c3554289503f03d4ce8ad0b9",
 	"_npm_package_name": "joplin-plugin-genmagic"
 }
