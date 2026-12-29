@@ -1,0 +1,26 @@
+{
+	"manifest_version": 1,
+	"id": "app.brewpage.joplin",
+	"app_min_version": "3.7",
+	"version": "1.0.0",
+	"name": "BrewPage",
+	"description": "Publish the selected note to BrewPage as a web page and copy the link. Publishing again updates the same page.",
+	"author": "BrewPage",
+	"homepage_url": "https://brewpage.app",
+	"repository_url": "https://github.com/kochetkov-ma/brewpage-joplin",
+	"keywords": [
+		"publish",
+		"share",
+		"markdown",
+		"web page"
+	],
+	"categories": [
+		"integrations"
+	],
+	"platforms": [
+		"desktop"
+	],
+	"_publish_hash": "sha256:fa95ed146085c99f043e859d2244fd3db5e1f84ca4d76b34184e5d8b4a818045",
+	"_publish_commit": "main:c770cdf32c611467beb84eafabd86b15e698ac26",
+	"_npm_package_name": "joplin-plugin-brewpage"
+}
