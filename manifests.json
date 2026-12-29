@@ -13291,7 +13291,7 @@
 		"manifest_version": 1,
 		"id": "org.lexweave.lookup",
 		"app_min_version": "3.7",
-		"version": "0.2.7",
+		"version": "0.3.0",
 		"name": "LexWeave Lookup",
 		"description": "Don't know an English word in your note? Double-click it (in the editor, then click the icon beside it): its meaning in this sentence, in your language, with IPA. Uses your own AI key (Gemini, OpenAI or Claude).",
 		"author": "LexWeave",
@@ -13306,8 +13306,8 @@
 		"platforms": [
 			"desktop"
 		],
-		"_publish_hash": "sha256:3a47ac50654e5a860ed551aefaf8146fe209eca79cb27fb89db6461a67689eff",
-		"_publish_commit": "main:f6b7d8156ab99715d3145499d6cfc0898baf3aef",
+		"_publish_hash": "sha256:935ca789944df820737f3685876abeb9a1fe25159ebe6e10da213935605227eb",
+		"_publish_commit": "main:8b00ffdae9a76985171e13149330c78191d6526f",
 		"_npm_package_name": "joplin-plugin-lexweave-lookup"
 	},
 	"smiles-codeblocks": {
