@@ -8049,7 +8049,7 @@
 		"manifest_version": 1,
 		"id": "com.bwat47.joplin-markdown-formatter",
 		"app_min_version": "3.5",
-		"version": "1.6.12",
+		"version": "1.7.0",
 		"platforms": [
 			"desktop",
 			"mobile"
@@ -8086,8 +8086,8 @@
 			"src": "images/markdown-formatter-promo.png",
 			"label": "Markdown Formatter Promo Tile"
 		},
-		"_publish_hash": "sha256:eff9d3a5d3b1a79d3faaede086b22b31c34fdd349087733eef088f9e48970e52",
-		"_publish_commit": "main:391af13fbfc9a8f1b710342f2463e72d8996cfc2",
+		"_publish_hash": "sha256:9a6d8c13d81fc71f40ee6830b43383837e152cd7ebfca94ebeeb0846e8471eb2",
+		"_publish_commit": "main:e90522fd6979b0c7e576687b49c1c3364c1e09e7",
 		"_npm_package_name": "joplin-plugin-markdown-formatter"
 	},
 	"io.github.pulsarlens.daily-growth-tracker": {
