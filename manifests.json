@@ -10157,7 +10157,7 @@
 		"manifest_version": 1,
 		"id": "app.scribe.joplin",
 		"app_min_version": "3.0",
-		"version": "0.1.99",
+		"version": "0.1.100",
 		"name": "Mnemo Scribe",
 		"description": "Your Mnemo Scribe voice notes in Joplin: synced both ways with the notebooks you choose, and a panel to ask your notes, read them for what next, search them by meaning, and record a new one.",
 		"author": "Mnemo Scribe",
@@ -10177,7 +10177,7 @@
 			"desktop",
 			"mobile"
 		],
-		"_publish_hash": "sha256:e4821d42c6e4628874e098471816a8045c9aa6a51b6003abe47b0fd6a466e09e",
+		"_publish_hash": "sha256:f41698af5fb6e773ee848ebfad15a6681cf2c714f0abc8f1a49414e70b596eda",
 		"_npm_package_name": "joplin-plugin-mnemo-scribe"
 	},
 	"com.sewlore.fabric-specimen-log": {
