@@ -14050,5 +14050,50 @@
 		"homepage_url": "https://github.com/surperedurs/linkvault",
 		"repository_url": "https://github.com/surperedurs/linkvault",
 		"_npm_package_name": "joplin-plugin-linkvault"
+	},
+	"ai.automatio.joplin": {
+		"manifest_version": 1,
+		"id": "ai.automatio.joplin",
+		"app_min_version": "3.2",
+		"version": "1.0.0",
+		"name": "Automatio",
+		"description": "Research a question into your note with sources, save web pages as Markdown, and give selected text to an AI agent with instructions in plain words.",
+		"author": "Automatio",
+		"homepage_url": "https://automatio.ai",
+		"repository_url": "https://github.com/automatio-co/automatio-joplin",
+		"keywords": [
+			"ai",
+			"agent",
+			"research",
+			"web",
+			"automatio"
+		],
+		"categories": [
+			"productivity",
+			"integrations"
+		],
+		"platforms": [
+			"desktop"
+		],
+		"screenshots": [
+			{
+				"src": "assets/result.png",
+				"label": "An answer with its sources in a note"
+			},
+			{
+				"src": "assets/question.png",
+				"label": "Ask a question about anything"
+			}
+		],
+		"icons": {
+			"16": "assets/icon16.png",
+			"32": "assets/icon32.png",
+			"48": "assets/icon48.png",
+			"128": "assets/icon128.png"
+		},
+		"promo_tile": {},
+		"_publish_hash": "sha256:0de25e71c9ee3cdacfe7b90b9de2967263f672c73c23aa83c087083b1ad71c30",
+		"_publish_commit": "main:9add16f9c2fb7137e6619899071d67d3182eae3c",
+		"_npm_package_name": "joplin-plugin-automatio"
 	}
 }
