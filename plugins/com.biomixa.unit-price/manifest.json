@@ -1,0 +1,41 @@
+{
+	"manifest_version": 1,
+	"id": "com.biomixa.unit-price",
+	"app_min_version": "3.0",
+	"version": "1.0.0",
+	"name": "Unit Price",
+	"description": "List a few package sizes and prices in a ```unitprice block and see the price per 100 g, 100 ml or item, cheapest first. Optional cost per serving and per 30 days. Works offline.",
+	"author": "BIOMIXA",
+	"homepage_url": "https://biomixa.com/",
+	"keywords": [
+		"unit price",
+		"shopping",
+		"groceries",
+		"budget",
+		"price comparison",
+		"price per ounce"
+	],
+	"categories": [
+		"productivity",
+		"viewer"
+	],
+	"screenshots": [
+		{
+			"src": "images/screenshot.png",
+			"label": "Four peanut butter sizes compared per 100 g, per serving and per 30 days"
+		}
+	],
+	"icons": {
+		"16": "images/icon-16.png",
+		"32": "images/icon-32.png",
+		"48": "images/icon-48.png",
+		"128": "images/icon-128.png"
+	},
+	"promo_tile": {
+		"src": "images/promo-tile.png",
+		"label": "Unit Price for Joplin"
+	},
+	"_publish_hash": "sha256:0f9c467efb6e73724eee12c83b1ead1de5a8286cd39fab6a431ea75d46e13505",
+	"_publish_commit": "",
+	"_npm_package_name": "joplin-plugin-unit-price"
+}
