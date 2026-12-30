@@ -14021,5 +14021,34 @@
 		},
 		"promo_tile": {},
 		"_npm_package_name": "@yapapp-cc/joplin-plugin-yap-dictation"
+	},
+	"io.linkvault.desktop": {
+		"manifest_version": 1,
+		"id": "io.linkvault.desktop",
+		"app_min_version": "3.4.2",
+		"version": "1.2.0",
+		"name": "LinkVault",
+		"description": "智能书签收藏库：主编辑区内嵌工作台（卡片视图、详情抽屉、AI 摘要与标签、离线快照），与 LinkVault 浏览器扩展互通",
+		"author": "LinkVault",
+		"keywords": [
+			"bookmarks",
+			"clipper",
+			"ai",
+			"linkwarden",
+			"karakeep"
+		],
+		"platforms": [
+			"desktop"
+		],
+		"categories": [
+			"productivity",
+			"integrations"
+		],
+		"icons": {
+			"48": "icons/48.png"
+		},
+		"homepage_url": "https://github.com/surperedurs/linkvault",
+		"repository_url": "https://github.com/surperedurs/linkvault",
+		"_npm_package_name": "joplin-plugin-linkvault"
 	}
 }
