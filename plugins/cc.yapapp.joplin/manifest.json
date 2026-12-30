@@ -1,0 +1,38 @@
+{
+	"manifest_version": 1,
+	"id": "cc.yapapp.joplin",
+	"app_min_version": "3.0",
+	"platforms": [
+		"desktop"
+	],
+	"version": "1.0.0",
+	"name": "Yap Offline Dictation",
+	"description": "Private, 100% offline voice dictation history, 1-click note insertion, and Custom Words sync for Joplin with Yap (Mac & Windows). Zero cloud uploads.",
+	"author": "Yap (O-mega Enterprise, Inc.)",
+	"homepage_url": "https://yapapp.cc/download?utm_source=joplin-plugin&utm_medium=store&utm_campaign=joplin-dictation",
+	"repository_url": "https://github.com/founden-bot/offline-voice-coding-kit",
+	"keywords": [
+		"dictation",
+		"voice",
+		"voice-typing",
+		"speech-to-text",
+		"offline",
+		"whisper",
+		"transcription",
+		"privacy",
+		"yap"
+	],
+	"categories": [
+		"productivity",
+		"editor"
+	],
+	"screenshots": [],
+	"icons": {
+		"16": "icons/icon-16.png",
+		"32": "icons/icon-32.png",
+		"48": "icons/icon-48.png",
+		"128": "icons/icon-128.png"
+	},
+	"promo_tile": {},
+	"_npm_package_name": "@yapapp-cc/joplin-plugin-yap-dictation"
+}
