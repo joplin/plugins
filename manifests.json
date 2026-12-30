@@ -12613,9 +12613,9 @@
 		"manifest_version": 1,
 		"id": "real.ursus-tree.panel",
 		"app_min_version": "3.2",
-		"version": "2.0.1",
+		"version": "2.1.0",
 		"name": "Tree Panel",
-		"description": "Obsidian-like file explorer: one tree replaces the sidebar and note list, giving your notes more room. Adds Favorites, Archive, Recent notes and full tag management.",
+		"description": "Obsidian-like file explorer: one tree replaces the sidebar and note list, giving your notes more room. Adds Favorites, Archive, Recent notes, Saved searches and full Tag management.",
 		"author": "Real.Ursus",
 		"homepage_url": "https://github.com/RealUrsus/TreePanel",
 		"repository_url": "https://github.com/RealUrsus/TreePanel",
@@ -12631,10 +12631,12 @@
 			"tag tree",
 			"navigation",
 			"recent notes",
+			"search",
+			"saved searches",
 			"favorites",
 			"archive",
 			"bookmarks",
-			"tags"
+			"tag"
 		],
 		"categories": [
 			"appearance",
@@ -12665,6 +12667,22 @@
 			{
 				"src": "screenshots/Tree Panel - Archive.png",
 				"label": "Archive: finished notebooks out of the way and protected from accidental changes, with their full path; Recover brings them back"
+			},
+			{
+				"src": "screenshots/Tree Panel - Saved Search Tree.png",
+				"label": "Saved searches: the searches you use often at the top of the tree, each with its notes under it"
+			},
+			{
+				"src": "screenshots/Tree Panel - Saved Search Tag.png",
+				"label": "Saving a search: type it in the search box and click the bookmark"
+			},
+			{
+				"src": "screenshots/Tree Panel - Saved Search Basic.png",
+				"label": "New search, Basic: type the search with Joplin's syntax, for notes that match all of it or any of it"
+			},
+			{
+				"src": "screenshots/Tree Panel - Saved Search Advanced.png",
+				"label": "New search, Advanced: build the search from filters such as tag, notebook and date, without knowing the syntax"
 			},
 			{
 				"src": "screenshots/Tree Panel - Vanilla Option.png",
@@ -12704,8 +12722,8 @@
 		"platforms": [
 			"desktop"
 		],
-		"_publish_hash": "sha256:c1bf3af3ac1daf0dff67011871c2127e0379baa92593e862bcf6ea43f5d80158",
-		"_publish_commit": "main:0957eb0280c687a8dab9f4bfa3f8dbe5021c338c",
+		"_publish_hash": "sha256:127f961e3d4e3fd7d388754eb681f8da97892a2d155a94f9da0f5c1343797dfe",
+		"_publish_commit": "main:9afe7d0af319f6b26c2ae95b5eb6a8aa37d292b9",
 		"_npm_package_name": "joplin-plugin-tree-panel"
 	},
 	"ai.nodecode.joplin": {
