@@ -14113,5 +14113,29 @@
 		"_publish_hash": "sha256:0de25e71c9ee3cdacfe7b90b9de2967263f672c73c23aa83c087083b1ad71c30",
 		"_publish_commit": "main:9add16f9c2fb7137e6619899071d67d3182eae3c",
 		"_npm_package_name": "joplin-plugin-automatio"
+	},
+	"io.github.bettercustomorder.joplin": {
+		"manifest_version": 1,
+		"id": "io.github.bettercustomorder.joplin",
+		"app_min_version": "3.7",
+		"platforms": [
+			"desktop",
+			"mobile"
+		],
+		"version": "0.5.4",
+		"name": "Better Custom Order",
+		"author": "Better Custom Order contributors",
+		"description": "Reorder notebooks and notes by drag or exact position. Ручная сортировка блокнотов и заметок.",
+		"keywords": [
+			"sort",
+			"folders",
+			"custom order",
+			"notes",
+			"порядок"
+		],
+		"repository_url": "https://github.com/MedRik05/joplin-better-custom-order",
+		"_publish_hash": "sha256:5314b899e5d8c82a1b7e3b6034125d139d9f7f7f3861ca7230abc01e1976881c",
+		"_publish_commit": "main:fc3bf61f6119d96053b934bf5a26bb21acd949e2",
+		"_npm_package_name": "joplin-plugin-better-custom-order"
 	}
 }
