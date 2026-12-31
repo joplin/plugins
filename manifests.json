@@ -6325,7 +6325,7 @@
 		"manifest_version": 1,
 		"id": "com.bwat47.joplin-markdown-alerts",
 		"app_min_version": "3.3",
-		"version": "1.9.0",
+		"version": "1.9.1",
 		"platforms": [
 			"desktop",
 			"mobile"
@@ -6374,8 +6374,8 @@
 			"src": "images/markdown-alerts-promo.png",
 			"label": "Markdown Alerts Promo Tile"
 		},
-		"_publish_hash": "sha256:31313eff1ebb3f83bea52f3d20cda1901e67f5a0ac6d34796ebca780f55ea64c",
-		"_publish_commit": "main:983a961fcb57599e9e984fcbd3e290e8695b0cca",
+		"_publish_hash": "sha256:d93483426b1cda3ac58244bc91cd9a26676f87bd996affcd715823ad49a4d139",
+		"_publish_commit": "main:dbed5c6a2c4b90660e04b9bdbb937f5adcc4f4b8",
 		"_npm_package_name": "joplin-plugin-markdown-alerts"
 	},
 	"com.cogitations.ai-writing-toolkit": {
