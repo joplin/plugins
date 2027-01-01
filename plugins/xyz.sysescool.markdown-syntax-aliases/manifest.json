@@ -6,11 +6,11 @@
 		"desktop",
 		"mobile"
 	],
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"name": "Md Syntax Aliases",
 	"description": "Customize alternative characters for Markdown syntax to improve multilingual typing compatibility.",
 	"author": "sysescool",
-	"homepage_url": "",
+	"homepage_url": "https://github.com/sysescool/Md-SyntaxAliases",
 	"repository_url": "https://github.com/sysescool/Md-SyntaxAliases",
 	"keywords": [],
 	"categories": [
@@ -19,7 +19,7 @@
 	"screenshots": [],
 	"icons": {},
 	"promo_tile": {},
-	"_publish_hash": "sha256:75309bda9726e526be000fb99b3b16565077ae3d2505b7c2f943c27ee4b47fb1",
-	"_publish_commit": "main:89e9668cde493a56a917bada73a13719d70f2647",
+	"_publish_hash": "sha256:bf067f6f232e78e82514a127a53a9a2b9a27ebe27c450b1a1eddc95627882fb1",
+	"_publish_commit": "main:cd2a930b80879ff38e7704427e7779f67059c099",
 	"_npm_package_name": "joplin-plugin-md-syntax-aliases"
 }
