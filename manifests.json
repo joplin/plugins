@@ -14178,5 +14178,36 @@
 		"_publish_hash": "sha256:0f9c467efb6e73724eee12c83b1ead1de5a8286cd39fab6a431ea75d46e13505",
 		"_publish_commit": "",
 		"_npm_package_name": "joplin-plugin-unit-price"
+	},
+	"com.700gram.ExpandSection": {
+		"manifest_version": 1,
+		"id": "com.700gram.ExpandSection",
+		"app_min_version": "3.7",
+		"version": "1.0.1",
+		"name": "Expand Section",
+		"description": "Expand or collapse sections in Markdown notes",
+		"author": "700gram",
+		"homepage_url": "https://github.com/700gram/joplin-plugin-expand-section",
+		"repository_url": "https://github.com/700gram/joplin-plugin-expand-section",
+		"keywords": [
+			"collapse",
+			"details",
+			"expand"
+		],
+		"categories": [
+			"editor",
+			"productivity"
+		],
+		"screenshots": [
+			{
+				"src": "screenshots/expand-section.png",
+				"label": "Expand Section toolbar button and collapsible Markdown section"
+			}
+		],
+		"icons": {},
+		"promo_tile": {},
+		"_publish_hash": "sha256:2e6f05e39915cb358073d734e2b278fa70b07f8eaf9e6dbfee2d50d020127fd9",
+		"_publish_commit": "main:164e65b67ddf42903a5f56578fb3de0fdf9ddc74",
+		"_npm_package_name": "joplin-plugin-expand-section"
 	}
 }
