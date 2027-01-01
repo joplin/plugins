@@ -1,0 +1,19 @@
+{
+	"manifest_version": 1,
+	"id": "com.700gram.JustCodeBlock",
+	"app_min_version": "3.7",
+	"version": "1.0.0",
+	"name": "Just Code Block",
+	"description": "Just add Code Block",
+	"author": "700grm",
+	"homepage_url": "https://github.com/700gram/joplin-plugin-just-code-block",
+	"repository_url": "https://github.com/700gram/joplin-plugin-just-code-block",
+	"keywords": [],
+	"categories": [],
+	"screenshots": [],
+	"icons": {},
+	"promo_tile": {},
+	"_publish_hash": "sha256:0e141c3f9055411b263675d0fcbd06056032240509ac06c168aba0bac63393cf",
+	"_publish_commit": "main:aa84be2c5585e41095636b87d2e9fa0867689b6f",
+	"_npm_package_name": "joplin-plugin-just-code-block"
+}
