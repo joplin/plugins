@@ -14209,5 +14209,24 @@
 		"_publish_hash": "sha256:2e6f05e39915cb358073d734e2b278fa70b07f8eaf9e6dbfee2d50d020127fd9",
 		"_publish_commit": "main:164e65b67ddf42903a5f56578fb3de0fdf9ddc74",
 		"_npm_package_name": "joplin-plugin-expand-section"
+	},
+	"com.700gram.SidebarDeclutter": {
+		"manifest_version": 1,
+		"id": "com.700gram.SidebarDeclutter",
+		"app_min_version": "3.7",
+		"version": "1.0.0",
+		"name": "Sidebar Declutter",
+		"description": "SidebarDeclutter helps keep the sidebar uncluttered by hiding unwanted sections",
+		"author": "700grm",
+		"homepage_url": "https://github.com/700gram/joplin-plugin-sidebar-declutter",
+		"repository_url": "https://github.com/700gram/joplin-plugin-sidebar-declutter",
+		"keywords": [],
+		"categories": [],
+		"screenshots": [],
+		"icons": {},
+		"promo_tile": {},
+		"_publish_hash": "sha256:d9ba7311f32f9667d5e38ee0e177be079a641643d213ab44a73d315a899be8a1",
+		"_publish_commit": "main:58b759a7383e09f81f23fb7f4e94cf0afd829836",
+		"_npm_package_name": "joplin-plugin-sidebar-declutter"
 	}
 }
