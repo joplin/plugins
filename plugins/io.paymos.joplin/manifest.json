@@ -2,7 +2,7 @@
 	"manifest_version": 1,
 	"id": "io.paymos.joplin",
 	"app_min_version": "2.8",
-	"version": "1.0.0",
+	"version": "1.0.2",
 	"name": "Paymos Crypto Payments",
 	"description": "Create Paymos crypto payment invoices (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 networks), insert hosted checkout links into Markdown notes, refresh invoice statuses, and verify webhooks offline.",
 	"author": "Paymos Labs",
@@ -25,6 +25,6 @@
 	"platforms": [
 		"desktop"
 	],
-	"_publish_hash": "sha256:2b8030c16ae9d2a8cfd696ee61700d2b89f5fe8c448efc5f1d4c86fe83238cd8",
+	"_publish_hash": "sha256:d1b5c3ce58b7419871c67c240ff815f2c25c535e6c52f2b1f7bf74dbb5b06cbe",
 	"_npm_package_name": "joplin-plugin-paymos"
 }
