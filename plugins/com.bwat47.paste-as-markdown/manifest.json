@@ -2,7 +2,7 @@
 	"manifest_version": 1,
 	"id": "com.bwat47.paste-as-markdown",
 	"app_min_version": "3.3",
-	"version": "1.6.4",
+	"version": "1.7.0",
 	"name": "Paste HTML as Markdown",
 	"description": "Paste clipboard HTML as clean markdown",
 	"author": "bwat47",
@@ -49,7 +49,7 @@
 		"src": "images/pasteasmarkdown_promo_tile.png",
 		"label": "Paste as Markdown Promo Tile"
 	},
-	"_publish_hash": "sha256:960d487589eaf07a954affaee5f307ab48be3ad01d57ec7f71a46f8e8b2a0955",
-	"_publish_commit": "main:a1f3caad6b5ae20fe0e51c3a4c62789beb4acda3",
+	"_publish_hash": "sha256:8a6829bf6b85bed2d69b170362dccb21aab19a8332a76b29fc585e6ab6e2370c",
+	"_publish_commit": "main:5b8df5a5e31afd5fba92fd77a7eb25a6cbdd20b1",
 	"_npm_package_name": "joplin-plugin-paste-as-markdown"
 }
