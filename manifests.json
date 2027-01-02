@@ -14073,7 +14073,7 @@
 		"manifest_version": 1,
 		"id": "ai.automatio.joplin",
 		"app_min_version": "3.2",
-		"version": "1.0.0",
+		"version": "1.0.1",
 		"name": "Automatio",
 		"description": "Research a question into your note with sources, save web pages as Markdown, and give selected text to an AI agent with instructions in plain words.",
 		"author": "Automatio",
@@ -14110,8 +14110,8 @@
 			"128": "assets/icon128.png"
 		},
 		"promo_tile": {},
-		"_publish_hash": "sha256:0de25e71c9ee3cdacfe7b90b9de2967263f672c73c23aa83c087083b1ad71c30",
-		"_publish_commit": "main:9add16f9c2fb7137e6619899071d67d3182eae3c",
+		"_publish_hash": "sha256:aa3fe674bff8cc2c7cf36589763d406cbf26db02541fa5715d4ead78f1dad4b7",
+		"_publish_commit": "main:6a18031b5fd4e0069e8594fa9d85bc277e53d589",
 		"_npm_package_name": "joplin-plugin-automatio"
 	},
 	"io.github.bettercustomorder.joplin": {
