@@ -1,0 +1,38 @@
+{
+	"manifest_version": 1,
+	"id": "com.sohampatwardhan.json-explorer",
+	"app_min_version": "3.7",
+	"platforms": [
+		"desktop"
+	],
+	"version": "0.2.0",
+	"name": "JSON Explorer",
+	"description": "Turns every json code block in a rendered note into an interactive explorer, with a button that opens the same JSON in a large dialog.",
+	"author": "Soham Patwardhan",
+	"homepage_url": "https://github.com/sohampatwardhan/json-explorer-joplin",
+	"repository_url": "https://github.com/sohampatwardhan/json-explorer-joplin",
+	"keywords": [
+		"json",
+		"explorer",
+		"viewer"
+	],
+	"categories": [
+		"viewer",
+		"developer tools"
+	],
+	"screenshots": [
+		{
+			"src": "docs/images/inline.png",
+			"label": "A json code block shown as an explorer inside a note"
+		},
+		{
+			"src": "docs/images/popout.png",
+			"label": "The same JSON in the pop-out dialog, as a graph"
+		}
+	],
+	"icons": {},
+	"promo_tile": {},
+	"_publish_hash": "sha256:0ca7a7a6cb09e99dd789985d4d501195ecae2c1f8a409672bf686b0bd98b4244",
+	"_publish_commit": "master:cae0adf275e2eb80edc919a8c787feada0dfe907",
+	"_npm_package_name": "joplin-plugin-json-explorer"
+}
